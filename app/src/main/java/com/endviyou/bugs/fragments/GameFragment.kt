@@ -21,6 +21,7 @@ import kotlinx.coroutines.withContext
 import com.endviyou.bugs.network.GoldRepository
 import com.endviyou.bugs.viewmodels.GameViewModel
 import org.koin.androidx.viewmodel.ext.android.viewModel
+import com.endviyou.bugs.viewmodels.TournamentViewModel
 
 class GameFragment : Fragment() {
 
@@ -36,6 +37,7 @@ class GameFragment : Fragment() {
     private val gameViewModel: GameViewModel by viewModel()
 
     private lateinit var btnTournament: Button
+    private val tournamentViewModel: TournamentViewModel by viewModel()
 
 
     override fun onCreateView(
@@ -117,11 +119,38 @@ class GameFragment : Fragment() {
         // Конец игры
         gameViewModel.gameFinished.observe(viewLifecycleOwner) { finished ->
             if (finished) {
-                Toast.makeText(requireContext(), "Раунд окончен!", Toast.LENGTH_LONG).show()
-                saveScoreToDatabase()
-                gameView.setScore(0)
-                tvScore.text = "Очки: 0"
-                gameViewModel.resetGame()
+                val finalScore = gameViewModel.score
+
+                // Если идет турнир
+                if (tournamentViewModel.isTournamentActive) {
+                    val currentPlayer = tournamentViewModel.getCurrentPlayer()
+
+                    // Сохраняем очки и переходим к следующему
+                    val hasNext = tournamentViewModel.saveScoreAndNext(finalScore)
+
+                    Toast.makeText(
+                        requireContext(),
+                        "${currentPlayer?.nickname}: $finalScore очков",
+                        Toast.LENGTH_SHORT
+                    ).show()
+
+                    if (hasNext) {
+                        // Есть еще игроки
+                        val nextPlayer = tournamentViewModel.getCurrentPlayer()!!
+                        Toast.makeText(requireContext(), "Ход: ${nextPlayer.nickname}", Toast.LENGTH_LONG).show()
+                        startNewTournamentRound()
+                    } else {
+                        // Турнир закончен, показываем итоги
+                        showFinalResults()
+                    }
+                } else {
+                    // Обычная одиночная игра
+                    Toast.makeText(requireContext(), "Раунд окончен! Очки: $finalScore", Toast.LENGTH_LONG).show()
+                    saveScoreToDatabase()
+                    gameView.setScore(0)
+                    tvScore.text = "Очки: 0"
+                    gameViewModel.resetGame()
+                }
             }
         }
     }
@@ -203,6 +232,62 @@ class GameFragment : Fragment() {
         return prefs.getString("nickname", null)
     }
 
+    private fun startNewTournamentRound() {
+        val currentPlayer = tournamentViewModel.getCurrentPlayer() ?: return
+
+        // 1. Сбрасываем счет и время
+        gameViewModel.resetGame()
+        gameView.setScore(0)
+        tvScore.text = "${currentPlayer.nickname}: 0"
+        tvTimer.text = "$roundDuration"
+
+        // 2. Показываем диалог подготовки
+        showPreparationDialog(currentPlayer.nickname)
+    }
+
+    private fun showPreparationDialog(playerName: String) {
+        val textView = TextView(requireContext()).apply {
+            text = "3"
+            textSize = 60f
+            gravity = android.view.Gravity.CENTER
+            setTextColor(android.graphics.Color.parseColor("#e65100"))
+            setPadding(0, 50, 0, 50)
+        }
+
+        val dialog = androidx.appcompat.app.AlertDialog.Builder(requireContext())
+            .setTitle("Приготовиться: $playerName")
+            .setView(textView)
+            .setCancelable(false)
+            .create()
+
+        dialog.show()
+
+        // Используем Handler для последовательных обновлений
+        val handler = android.os.Handler(android.os.Looper.getMainLooper())
+
+        // Через 0 сек показываем 3 (уже показано)
+        // Через 1 сек — 2
+        handler.postDelayed({
+            textView.text = "2"
+        }, 1000)
+
+        // Через 2 сек — 1
+        handler.postDelayed({
+            textView.text = "1"
+        }, 2000)
+
+        // Через 3 сек — ПОЕХАЛИ и запуск игры
+        handler.postDelayed({
+            textView.text = "ПОЕХАЛИ!"
+        }, 3000)
+
+        // Через 3.5 сек — закрываем окно и запускаем игру
+        handler.postDelayed({
+            dialog.dismiss()
+            gameViewModel.startNewGame(roundDuration)
+        }, 3500)
+    }
+
     private fun showTournamentPlayerSelection() {
         CoroutineScope(Dispatchers.IO).launch {
             val dao = AppDatabase.getInstance(requireContext()).bestRecordDao()
@@ -244,17 +329,48 @@ class GameFragment : Fragment() {
                                 Toast.LENGTH_LONG
                             ).show()
                         } else {
-                            // TODO: Запуск турнира (следующий этап)
-                            Toast.makeText(
-                                requireContext(),
-                                "Выбрано: ${selectedPlayers.joinToString()}",
-                                Toast.LENGTH_LONG
-                            ).show()
+                            // 1. Запускаем турнир во ViewModel
+                            tournamentViewModel.startTournament(selectedPlayers)
+
+                            // 2. Показываем, кто играет первым
+                            val firstPlayer = tournamentViewModel.getCurrentPlayer()!!.nickname
+                            Toast.makeText(requireContext(), "Начинает: $firstPlayer", Toast.LENGTH_LONG).show()
+
+                            // 3. Запускаем игру для первого игрока (сбрасываем прошлый счет)
+                            startNewTournamentRound()
                         }
                     }
                     .setNegativeButton("Отмена", null)
                     .show()
             }
         }
+    }
+
+    private fun showFinalResults() {
+        val results = tournamentViewModel.getFinalResults()
+
+        // Формируем красивый текст с местами
+        val message = buildString {
+            appendLine("🏆 ИТОГИ ТУРНИРА 🏆\n")
+            results.forEachIndexed { index, player ->
+                val place = when(index) {
+                    0 -> "🥇 1 место"
+                    1 -> "🥈 2 место"
+                    2 -> "🥉 3 место"
+                    else -> "   ${index + 1} место"
+                }
+                appendLine("$place: ${player.nickname} — ${player.score} очков")
+            }
+        }
+
+        androidx.appcompat.app.AlertDialog.Builder(requireContext())
+            .setTitle("Турнир завершен")
+            .setMessage(message)
+            .setPositiveButton("ОК") { _, _ ->
+                tournamentViewModel.endTournament()
+                tvScore.text = "Очки: 0"
+            }
+            .setCancelable(false)
+            .show()
     }
 }
