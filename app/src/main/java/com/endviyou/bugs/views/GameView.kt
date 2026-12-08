@@ -436,56 +436,71 @@ class GameView @JvmOverloads constructor(
     // ===== КАСАНИЯ =====
 
     override fun onTouchEvent(event: MotionEvent): Boolean {
-        if (event.action == MotionEvent.ACTION_DOWN) {
-            val touchX = event.x
-            val touchY = event.y
+        // actionMasked нужен, чтобы отлавливать ВТОРОЙ палец (ACTION_POINTER_DOWN)
+        when (event.actionMasked) {
+            MotionEvent.ACTION_DOWN,
+            MotionEvent.ACTION_POINTER_DOWN -> {
 
-            // Бонус
-            if (bonusVisible) {
-                val dx = touchX - bonusX
-                val dy = touchY - bonusY
-                if (Math.sqrt((dx * dx + dy * dy).toDouble()) <= bonusSize) {
-                    activateGravityMode()
-                    invalidate()
-                    return true
-                }
+                // actionIndex подсказывает, какой именно палец только что коснулся экрана
+                val pointerIndex = event.actionIndex
+                val touchX = event.getX(pointerIndex)
+                val touchY = event.getY(pointerIndex)
+
+                // Дальше вызываем нашу функцию обработки нажатия (передаем координаты)
+                handleTap(touchX, touchY)
+
+                return true
             }
-
-            // Ищем жука (включая золотого таракана)
-            val hitBug = bugs.find { bug ->
-                val dx = touchX - bug.x
-                val dy = touchY - bug.y
-                Math.sqrt((dx * dx + dy * dy).toDouble()) <= bug.size
-            }
-
-            if (hitBug != null) {
-                bugs.remove(hitBug)
-                score += hitBug.points
-                onScoreChanged?.invoke(score)
-                popups.add(
-                    PopupText(
-                        x = hitBug.x,
-                        y = hitBug.y,
-                        text = if (hitBug.points > 0) "+${hitBug.points}" else "${hitBug.points}",
-                        color = if (hitBug.points > 0) Color.rgb(0, 200, 0) else Color.RED
-                    )
-                )
-                // Если это был золотой таракан — не спавним нового
-                if (hitBug.type != BugType.BONUS) {
-                    spawnBug()
-                }
-            } else {
-                score -= 5
-                onScoreChanged?.invoke(score)
-                popups.add(PopupText(touchX, touchY, "-5", Color.RED))
-            }
-
-            invalidate()
-            return true
         }
         return super.onTouchEvent(event)
     }
 
+    // Выносим логику нажатия в отдельный метод, чтобы не дублировать код
+    private fun handleTap(touchX: Float, touchY: Float) {
+        // 1. Проверяем бонус (звездочку гравитации)
+        if (bonusVisible) {
+            val dx = touchX - bonusX
+            val dy = touchY - bonusY
+            if (Math.sqrt((dx * dx + dy * dy).toDouble()) <= bonusSize) {
+                activateGravityMode()
+                invalidate()
+                return
+            }
+        }
+
+
+        // 3. Ищем обычного жука
+        val hitBug = bugs.find { bug ->
+            val dx = touchX - bug.x
+            val dy = touchY - bug.y
+            Math.sqrt((dx * dx + dy * dy).toDouble()) <= bug.size
+        }
+
+        if (hitBug != null) {
+            // Попадание
+            bugs.remove(hitBug)
+            score += hitBug.points
+            onScoreChanged?.invoke(score)
+            popups.add(
+                PopupText(
+                    x = hitBug.x,
+                    y = hitBug.y,
+                    text = if (hitBug.points > 0) "+${hitBug.points}" else "${hitBug.points}",
+                    color = if (hitBug.points > 0) Color.rgb(0, 200, 0) else Color.RED
+                )
+            )
+            if (hitBug.type != BugType.BONUS) {
+                spawnBug()
+            }
+        } else {
+            // Промах
+            score -= 5
+            onScoreChanged?.invoke(score)
+            popups.add(PopupText(touchX, touchY, "-5", Color.RED))
+        }
+
+        invalidate()
+    }
     // ===== УПРАВЛЕНИЕ =====
 
     fun startGame() {
