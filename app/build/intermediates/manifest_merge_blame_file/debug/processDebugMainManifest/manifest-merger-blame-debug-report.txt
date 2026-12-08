@@ -17,163 +17,166 @@
 12    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
 12-->/Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:5:5-79
 12-->/Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:5:22-76
-13
-14    <permission
-14-->[androidx.core:core:1.10.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/e981b9a706076f19d4709514be33b1fb/transformed/core-1.10.1/AndroidManifest.xml:22:5-24:47
-15        android:name="com.endviyou.bugs.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
-15-->[androidx.core:core:1.10.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/e981b9a706076f19d4709514be33b1fb/transformed/core-1.10.1/AndroidManifest.xml:23:9-81
-16        android:protectionLevel="signature" />
-16-->[androidx.core:core:1.10.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/e981b9a706076f19d4709514be33b1fb/transformed/core-1.10.1/AndroidManifest.xml:24:9-44
-17
-18    <uses-permission android:name="com.endviyou.bugs.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
-18-->[androidx.core:core:1.10.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/e981b9a706076f19d4709514be33b1fb/transformed/core-1.10.1/AndroidManifest.xml:26:5-97
-18-->[androidx.core:core:1.10.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/e981b9a706076f19d4709514be33b1fb/transformed/core-1.10.1/AndroidManifest.xml:26:22-94
-19
-20    <application
-20-->/Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:7:5-42:19
-21        android:name="com.endviyou.bugs.BugsApplication"
-21-->/Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:8:9-40
-22        android:allowBackup="true"
-22-->/Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:11:9-35
-23        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
-23-->[androidx.core:core:1.10.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/e981b9a706076f19d4709514be33b1fb/transformed/core-1.10.1/AndroidManifest.xml:28:18-86
-24        android:dataExtractionRules="@xml/data_extraction_rules"
-24-->/Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:12:9-65
-25        android:debuggable="true"
-26        android:extractNativeLibs="false"
-26-->INJECTED
-27        android:fullBackupContent="@xml/backup_rules"
-27-->/Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:13:9-54
-28        android:icon="@mipmap/ic_launcher"
-28-->/Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:14:9-43
-29        android:label="@string/app_name"
-29-->/Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:15:9-41
-30        android:networkSecurityConfig="@xml/network_security_config"
-30-->/Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:10:9-69
-31        android:roundIcon="@mipmap/ic_launcher_round"
-31-->/Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:16:9-54
-32        android:supportsRtl="true"
-32-->/Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:17:9-35
-33        android:testOnly="true"
-34        android:theme="@style/Theme.Bugs"
-34-->/Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:18:9-42
-35        android:usesCleartextTraffic="true" >
-35-->/Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:9:9-44
-36        <activity
-36-->/Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:21:9-30:20
-37            android:name="com.endviyou.bugs.MainActivity"
-37-->/Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:22:13-41
-38            android:exported="true"
-38-->/Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:23:13-36
-39            android:windowSoftInputMode="adjustResize" >
-39-->/Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:24:13-55
-40            <intent-filter>
-40-->/Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:25:13-29:29
-41                <action android:name="android.intent.action.MAIN" />
-41-->/Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:26:17-69
-41-->/Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:26:25-66
-42
-43                <category android:name="android.intent.category.LAUNCHER" />
-43-->/Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:28:17-77
-43-->/Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:28:27-74
-44            </intent-filter>
-45        </activity>
-46
-47        <receiver
-47-->/Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:32:9-41:20
-48            android:name="com.endviyou.bugs.widgets.GoldWidgetProvider"
-48-->/Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:33:13-55
-49            android:exported="true" >
-49-->/Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:34:13-36
-50            <intent-filter>
-50-->/Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:35:13-37:29
-51                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
-51-->/Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:36:17-84
-51-->/Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:36:25-81
-52            </intent-filter>
-53
-54            <meta-data
-54-->/Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:38:13-40:60
-55                android:name="android.appwidget.provider"
-55-->/Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:39:17-58
-56                android:resource="@xml/gold_widget_info" />
-56-->/Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:40:17-57
-57        </receiver>
-58
-59        <provider
-59-->[androidx.emoji2:emoji2:1.2.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/5c40a9541bf2bb502070aa77e737eeb6/transformed/emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
-60            android:name="androidx.startup.InitializationProvider"
-60-->[androidx.emoji2:emoji2:1.2.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/5c40a9541bf2bb502070aa77e737eeb6/transformed/emoji2-1.2.0/AndroidManifest.xml:25:13-67
-61            android:authorities="com.endviyou.bugs.androidx-startup"
-61-->[androidx.emoji2:emoji2:1.2.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/5c40a9541bf2bb502070aa77e737eeb6/transformed/emoji2-1.2.0/AndroidManifest.xml:26:13-68
-62            android:exported="false" >
-62-->[androidx.emoji2:emoji2:1.2.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/5c40a9541bf2bb502070aa77e737eeb6/transformed/emoji2-1.2.0/AndroidManifest.xml:27:13-37
-63            <meta-data
-63-->[androidx.emoji2:emoji2:1.2.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/5c40a9541bf2bb502070aa77e737eeb6/transformed/emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
-64                android:name="androidx.emoji2.text.EmojiCompatInitializer"
-64-->[androidx.emoji2:emoji2:1.2.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/5c40a9541bf2bb502070aa77e737eeb6/transformed/emoji2-1.2.0/AndroidManifest.xml:30:17-75
-65                android:value="androidx.startup" />
-65-->[androidx.emoji2:emoji2:1.2.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/5c40a9541bf2bb502070aa77e737eeb6/transformed/emoji2-1.2.0/AndroidManifest.xml:31:17-49
-66            <meta-data
-66-->[androidx.lifecycle:lifecycle-process:2.7.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/d0e98d963e01e0ce79ba2a6aaf4accd0/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:29:13-31:52
-67                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
-67-->[androidx.lifecycle:lifecycle-process:2.7.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/d0e98d963e01e0ce79ba2a6aaf4accd0/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:30:17-78
-68                android:value="androidx.startup" />
-68-->[androidx.lifecycle:lifecycle-process:2.7.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/d0e98d963e01e0ce79ba2a6aaf4accd0/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:31:17-49
-69            <meta-data
-69-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:29:13-31:52
-70                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
-70-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:30:17-85
-71                android:value="androidx.startup" />
-71-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:31:17-49
-72        </provider>
-73
-74        <service
-74-->[androidx.room:room-runtime-android:2.7.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/84360f983b45706507a55e2f2c6e5741/transformed/room-runtime-release/AndroidManifest.xml:24:9-28:63
-75            android:name="androidx.room.MultiInstanceInvalidationService"
-75-->[androidx.room:room-runtime-android:2.7.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/84360f983b45706507a55e2f2c6e5741/transformed/room-runtime-release/AndroidManifest.xml:25:13-74
-76            android:directBootAware="true"
-76-->[androidx.room:room-runtime-android:2.7.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/84360f983b45706507a55e2f2c6e5741/transformed/room-runtime-release/AndroidManifest.xml:26:13-43
-77            android:exported="false" />
-77-->[androidx.room:room-runtime-android:2.7.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/84360f983b45706507a55e2f2c6e5741/transformed/room-runtime-release/AndroidManifest.xml:27:13-37
-78
-79        <receiver
-79-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:34:9-52:20
-80            android:name="androidx.profileinstaller.ProfileInstallReceiver"
-80-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:35:13-76
-81            android:directBootAware="false"
-81-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:36:13-44
-82            android:enabled="true"
-82-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:37:13-35
-83            android:exported="true"
-83-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:38:13-36
-84            android:permission="android.permission.DUMP" >
-84-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:39:13-57
-85            <intent-filter>
-85-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:40:13-42:29
-86                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
-86-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:41:17-91
-86-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:41:25-88
-87            </intent-filter>
-88            <intent-filter>
-88-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:43:13-45:29
-89                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
-89-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:44:17-85
-89-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:44:25-82
-90            </intent-filter>
-91            <intent-filter>
-91-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:46:13-48:29
-92                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
-92-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:47:17-88
-92-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:47:25-85
-93            </intent-filter>
-94            <intent-filter>
-94-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:49:13-51:29
-95                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
-95-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:50:17-95
-95-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:50:25-92
-96            </intent-filter>
-97        </receiver>
-98    </application>
-99
-100</manifest>
+13    <uses-permission android:name="android.permission.VIBRATE" />
+13-->/Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:6:5-66
+13-->/Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:6:22-63
+14
+15    <permission
+15-->[androidx.core:core:1.10.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/e981b9a706076f19d4709514be33b1fb/transformed/core-1.10.1/AndroidManifest.xml:22:5-24:47
+16        android:name="com.endviyou.bugs.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+16-->[androidx.core:core:1.10.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/e981b9a706076f19d4709514be33b1fb/transformed/core-1.10.1/AndroidManifest.xml:23:9-81
+17        android:protectionLevel="signature" />
+17-->[androidx.core:core:1.10.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/e981b9a706076f19d4709514be33b1fb/transformed/core-1.10.1/AndroidManifest.xml:24:9-44
+18
+19    <uses-permission android:name="com.endviyou.bugs.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+19-->[androidx.core:core:1.10.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/e981b9a706076f19d4709514be33b1fb/transformed/core-1.10.1/AndroidManifest.xml:26:5-97
+19-->[androidx.core:core:1.10.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/e981b9a706076f19d4709514be33b1fb/transformed/core-1.10.1/AndroidManifest.xml:26:22-94
+20
+21    <application
+21-->/Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:8:5-43:19
+22        android:name="com.endviyou.bugs.BugsApplication"
+22-->/Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:9:9-40
+23        android:allowBackup="true"
+23-->/Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:12:9-35
+24        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+24-->[androidx.core:core:1.10.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/e981b9a706076f19d4709514be33b1fb/transformed/core-1.10.1/AndroidManifest.xml:28:18-86
+25        android:dataExtractionRules="@xml/data_extraction_rules"
+25-->/Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:13:9-65
+26        android:debuggable="true"
+27        android:extractNativeLibs="false"
+27-->INJECTED
+28        android:fullBackupContent="@xml/backup_rules"
+28-->/Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:14:9-54
+29        android:icon="@mipmap/ic_launcher"
+29-->/Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:15:9-43
+30        android:label="@string/app_name"
+30-->/Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:16:9-41
+31        android:networkSecurityConfig="@xml/network_security_config"
+31-->/Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:11:9-69
+32        android:roundIcon="@mipmap/ic_launcher_round"
+32-->/Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:17:9-54
+33        android:supportsRtl="true"
+33-->/Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:18:9-35
+34        android:testOnly="true"
+35        android:theme="@style/Theme.Bugs"
+35-->/Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:19:9-42
+36        android:usesCleartextTraffic="true" >
+36-->/Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:10:9-44
+37        <activity
+37-->/Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:22:9-31:20
+38            android:name="com.endviyou.bugs.MainActivity"
+38-->/Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:23:13-41
+39            android:exported="true"
+39-->/Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:24:13-36
+40            android:windowSoftInputMode="adjustResize" >
+40-->/Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:25:13-55
+41            <intent-filter>
+41-->/Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:26:13-30:29
+42                <action android:name="android.intent.action.MAIN" />
+42-->/Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:27:17-69
+42-->/Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:27:25-66
+43
+44                <category android:name="android.intent.category.LAUNCHER" />
+44-->/Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:29:17-77
+44-->/Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:29:27-74
+45            </intent-filter>
+46        </activity>
+47
+48        <receiver
+48-->/Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:33:9-42:20
+49            android:name="com.endviyou.bugs.widgets.GoldWidgetProvider"
+49-->/Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:34:13-55
+50            android:exported="true" >
+50-->/Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:35:13-36
+51            <intent-filter>
+51-->/Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:36:13-38:29
+52                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+52-->/Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:37:17-84
+52-->/Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:37:25-81
+53            </intent-filter>
+54
+55            <meta-data
+55-->/Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:39:13-41:60
+56                android:name="android.appwidget.provider"
+56-->/Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:40:17-58
+57                android:resource="@xml/gold_widget_info" />
+57-->/Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:41:17-57
+58        </receiver>
+59
+60        <provider
+60-->[androidx.emoji2:emoji2:1.2.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/5c40a9541bf2bb502070aa77e737eeb6/transformed/emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
+61            android:name="androidx.startup.InitializationProvider"
+61-->[androidx.emoji2:emoji2:1.2.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/5c40a9541bf2bb502070aa77e737eeb6/transformed/emoji2-1.2.0/AndroidManifest.xml:25:13-67
+62            android:authorities="com.endviyou.bugs.androidx-startup"
+62-->[androidx.emoji2:emoji2:1.2.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/5c40a9541bf2bb502070aa77e737eeb6/transformed/emoji2-1.2.0/AndroidManifest.xml:26:13-68
+63            android:exported="false" >
+63-->[androidx.emoji2:emoji2:1.2.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/5c40a9541bf2bb502070aa77e737eeb6/transformed/emoji2-1.2.0/AndroidManifest.xml:27:13-37
+64            <meta-data
+64-->[androidx.emoji2:emoji2:1.2.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/5c40a9541bf2bb502070aa77e737eeb6/transformed/emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
+65                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+65-->[androidx.emoji2:emoji2:1.2.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/5c40a9541bf2bb502070aa77e737eeb6/transformed/emoji2-1.2.0/AndroidManifest.xml:30:17-75
+66                android:value="androidx.startup" />
+66-->[androidx.emoji2:emoji2:1.2.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/5c40a9541bf2bb502070aa77e737eeb6/transformed/emoji2-1.2.0/AndroidManifest.xml:31:17-49
+67            <meta-data
+67-->[androidx.lifecycle:lifecycle-process:2.7.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/d0e98d963e01e0ce79ba2a6aaf4accd0/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:29:13-31:52
+68                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+68-->[androidx.lifecycle:lifecycle-process:2.7.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/d0e98d963e01e0ce79ba2a6aaf4accd0/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:30:17-78
+69                android:value="androidx.startup" />
+69-->[androidx.lifecycle:lifecycle-process:2.7.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/d0e98d963e01e0ce79ba2a6aaf4accd0/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:31:17-49
+70            <meta-data
+70-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:29:13-31:52
+71                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+71-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:30:17-85
+72                android:value="androidx.startup" />
+72-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:31:17-49
+73        </provider>
+74
+75        <service
+75-->[androidx.room:room-runtime-android:2.7.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/84360f983b45706507a55e2f2c6e5741/transformed/room-runtime-release/AndroidManifest.xml:24:9-28:63
+76            android:name="androidx.room.MultiInstanceInvalidationService"
+76-->[androidx.room:room-runtime-android:2.7.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/84360f983b45706507a55e2f2c6e5741/transformed/room-runtime-release/AndroidManifest.xml:25:13-74
+77            android:directBootAware="true"
+77-->[androidx.room:room-runtime-android:2.7.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/84360f983b45706507a55e2f2c6e5741/transformed/room-runtime-release/AndroidManifest.xml:26:13-43
+78            android:exported="false" />
+78-->[androidx.room:room-runtime-android:2.7.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/84360f983b45706507a55e2f2c6e5741/transformed/room-runtime-release/AndroidManifest.xml:27:13-37
+79
+80        <receiver
+80-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:34:9-52:20
+81            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+81-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:35:13-76
+82            android:directBootAware="false"
+82-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:36:13-44
+83            android:enabled="true"
+83-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:37:13-35
+84            android:exported="true"
+84-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:38:13-36
+85            android:permission="android.permission.DUMP" >
+85-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:39:13-57
+86            <intent-filter>
+86-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:40:13-42:29
+87                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+87-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:41:17-91
+87-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:41:25-88
+88            </intent-filter>
+89            <intent-filter>
+89-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:43:13-45:29
+90                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+90-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:44:17-85
+90-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:44:25-82
+91            </intent-filter>
+92            <intent-filter>
+92-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:46:13-48:29
+93                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+93-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:47:17-88
+93-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:47:25-85
+94            </intent-filter>
+95            <intent-filter>
+95-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:49:13-51:29
+96                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+96-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:50:17-95
+96-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:50:25-92
+97            </intent-filter>
+98        </receiver>
+99    </application>
+100
+101</manifest>

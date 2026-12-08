@@ -19,6 +19,7 @@ import com.endviyou.bugs.R
 import com.endviyou.bugs.models.Bug
 import com.endviyou.bugs.models.BugType
 import kotlin.random.Random
+import com.endviyou.bugs.utils.VibrationHelper
 
 class GameView @JvmOverloads constructor(
     context: Context,
@@ -454,8 +455,6 @@ class GameView @JvmOverloads constructor(
         }
         return super.onTouchEvent(event)
     }
-
-    // Выносим логику нажатия в отдельный метод, чтобы не дублировать код
     private fun handleTap(touchX: Float, touchY: Float) {
         // 1. Проверяем бонус (звездочку гравитации)
         if (bonusVisible) {
@@ -463,13 +462,13 @@ class GameView @JvmOverloads constructor(
             val dy = touchY - bonusY
             if (Math.sqrt((dx * dx + dy * dy).toDouble()) <= bonusSize) {
                 activateGravityMode()
+                VibrationHelper.vibrateBonus(context) // <-- ВИБРАЦИЯ БОНУСА
                 invalidate()
                 return
             }
         }
 
-
-        // 3. Ищем обычного жука
+        // 2. Ищем жука
         val hitBug = bugs.find { bug ->
             val dx = touchX - bug.x
             val dy = touchY - bug.y
@@ -489,6 +488,13 @@ class GameView @JvmOverloads constructor(
                     color = if (hitBug.points > 0) Color.rgb(0, 200, 0) else Color.RED
                 )
             )
+            // Разная вибрация для золотого таракана и обычного
+            if (hitBug.type == BugType.BONUS) {
+                VibrationHelper.vibrateBonus(context) // <-- ЗОЛОТОЙ ТАРАКАН
+            } else {
+                VibrationHelper.vibrateHit(context)   // <-- ОБЫЧНЫЙ ЖУК
+            }
+
             if (hitBug.type != BugType.BONUS) {
                 spawnBug()
             }
@@ -497,6 +503,7 @@ class GameView @JvmOverloads constructor(
             score -= 5
             onScoreChanged?.invoke(score)
             popups.add(PopupText(touchX, touchY, "-5", Color.RED))
+            VibrationHelper.vibrateMiss(context) // <-- ВИБРАЦИЯ ПРОМАХА
         }
 
         invalidate()
