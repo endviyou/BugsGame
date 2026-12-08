@@ -4,59 +4,59 @@ ADDED from /Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:2
 INJECTED from /Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:2:1-44:12
 INJECTED from /Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:2:1-44:12
 INJECTED from /Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:2:1-44:12
-MERGED from [io.insert-koin:koin-android:3.5.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/919810decb6f0486bd9aa0f21c921ffc/transformed/koin-android-3.5.0/AndroidManifest.xml:2:1-11:12
-MERGED from [com.google.android.material:material:1.10.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/7a6f6c445b6bc21e1df88fd79790e080/transformed/material-1.10.0/AndroidManifest.xml:17:1-24:12
-MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/endviyou/.gradle/caches/9.6.0/transforms/3f7abffa21ef2a9a5b8b3cdcccd1c78f/transformed/constraintlayout-2.1.4/AndroidManifest.xml:2:1-11:12
-MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /Users/endviyou/.gradle/caches/9.6.0/transforms/73473debf2bc3ae85e7b398a6cb71678/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.appcompat:appcompat:1.6.1] /Users/endviyou/.gradle/caches/9.6.0/transforms/ca1fbba643946172f0eb441161d4de17/transformed/appcompat-1.6.1/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.recyclerview:recyclerview:1.3.1] /Users/endviyou/.gradle/caches/9.6.0/transforms/0dfa182e96a195b549153a6dc0d7ffe3/transformed/recyclerview-1.3.1/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.viewpager2:viewpager2:1.1.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/8f408bc92bdf6de2128f6e64402179ba/transformed/viewpager2-1.1.0/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.fragment:fragment:1.6.2] /Users/endviyou/.gradle/caches/9.6.0/transforms/a777394843db98ea25202f74acab99ff/transformed/fragment-1.6.2/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.fragment:fragment-ktx:1.6.2] /Users/endviyou/.gradle/caches/9.6.0/transforms/5836c89792f394e3ef48af2e4791aa01/transformed/fragment-ktx-1.6.2/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.activity:activity:1.8.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/a1e2740e90462d2150d213a10df738c5/transformed/activity-1.8.0/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.activity:activity-ktx:1.8.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/73d592fd8aec3328dfa5b3343c1f0bab/transformed/activity-ktx-1.8.0/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/c6202ea47b255418283c875ee282c113/transformed/emoji2-views-helper-1.2.0/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.emoji2:emoji2:1.2.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/0ef2663574c685146110c3d7d5f5004e/transformed/emoji2-1.2.0/AndroidManifest.xml:17:1-35:12
-MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/endviyou/.gradle/caches/9.6.0/transforms/bf9635e1b29fa723b253243f81f3fd7b/transformed/drawerlayout-1.1.1/AndroidManifest.xml:17:1-24:12
-MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/8f8c9da14d5ee22c4481ec9628b2b7f2/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:17:1-24:12
-MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/069821d9b0855b38f93f4cbbb3cbf381/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.transition:transition:1.2.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/b4a9e33eeb97ea0801fa5a6cb70c312f/transformed/transition-1.2.0/AndroidManifest.xml:17:1-24:12
-MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/0e66402096db9f0902b573d57763ca3f/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
-MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/4184f8a5c95f7b5ab27c3f0e46d3af1d/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
-MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/4c92fbade034298c51e6cfc182d28fe0/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.customview:customview:1.1.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/2c556b77a0d181f5fc15bcb39f265eb8/transformed/customview-1.1.0/AndroidManifest.xml:17:1-24:12
-MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/5058f0ac2d59a3e9c7b679a84365ea17/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.loader:loader:1.0.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/d4c8f555f8a4c522179086133c92b002/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.core:core:1.10.1] /Users/endviyou/.gradle/caches/9.6.0/transforms/d2f5fc3bb70eab2b621f6c6f444321ac/transformed/core-1.10.1/AndroidManifest.xml:17:1-30:12
-MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/endviyou/.gradle/caches/9.6.0/transforms/67b0db93f12a535aae3f86ec7690cdc7/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/endviyou/.gradle/caches/9.6.0/transforms/29dc8e8fe113d3a8ab4f381d3c53b17d/transformed/savedstate-1.2.1/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/a284b2c375b81c35fda3bcaedb0014c7/transformed/lifecycle-livedata-2.7.0/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/eb522ac0c10a01c4c52f346cdc46293f/transformed/lifecycle-livedata-core-2.7.0/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/5a720b13445cb86b79a6a77fb061651c/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:17:1-35:12
-MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/41b8d2c30247a8914037ba09e686209a/transformed/lifecycle-runtime-2.7.0/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/0c01d1576dff4fde7f55d002c59654d9/transformed/lifecycle-livedata-core-ktx-2.7.0/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/1c22a8feb763700ed0c9e9b4586fda54/transformed/lifecycle-viewmodel-2.7.0/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/84256946c24e86d4c32bd760bb0e7368/transformed/lifecycle-viewmodel-ktx-2.7.0/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/46a36377dbac4a20f7cea5fd07751980/transformed/lifecycle-runtime-ktx-2.7.0/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/8835f7bd2654da64fe1ba5b8884ce153/transformed/lifecycle-viewmodel-savedstate-2.7.0/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/c536b3eedc793f9e58ee1ba43f26daa0/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:17:1-23:12
-MERGED from [androidx.core:core-ktx:1.10.1] /Users/endviyou/.gradle/caches/9.6.0/transforms/44213ecc34596d6604f70c5de79f3ec8/transformed/core-ktx-1.10.1/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.room:room-runtime-android:2.7.1] /Users/endviyou/.gradle/caches/9.6.0/transforms/6563ffb07763fe5d2e8b7911f1e3bcef/transformed/room-runtime-release/AndroidManifest.xml:17:1-31:12
-MERGED from [androidx.room:room-ktx:2.7.1] /Users/endviyou/.gradle/caches/9.6.0/transforms/65b3dc739b4b776ae5015af2f3035ab1/transformed/room-ktx-2.7.1/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/endviyou/.gradle/caches/9.6.0/transforms/eee1f652b15317ed69b0862e9b28832b/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/endviyou/.gradle/caches/9.6.0/transforms/4739015fd3a512e416bd86bc6df4a873/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
-MERGED from [androidx.sqlite:sqlite-framework-android:2.5.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/8bebaea93476470f0f1fc9ca3ca05e16/transformed/sqlite-framework-release/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.sqlite:sqlite-android:2.5.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/e265d88481af87dbad044ccfb7915a8b/transformed/sqlite-release/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/e9a0755ecf31ea124da541200f7c38ff/transformed/cursoradapter-1.0.0/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.cardview:cardview:1.0.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/982a6fab25850043405f7d74987ad358/transformed/cardview-1.0.0/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/d8b5d7570e779d7e92b993f1bf2225f5/transformed/profileinstaller-1.3.0/AndroidManifest.xml:17:1-55:12
-MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/endviyou/.gradle/caches/9.6.0/transforms/54cb5efad870929d2d37d5fe559e5c95/transformed/startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
-MERGED from [androidx.tracing:tracing:1.0.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/679b33b1507a99d3ad1c53e70a0d3cfe/transformed/tracing-1.0.0/AndroidManifest.xml:17:1-24:12
-MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/af4a6a2ea70814e3c85719624757b261/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/f514151e992238176b895c9dc6ea3cc9/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/61f9cd2685c43479b5ebf01a4d3c6fdc/transformed/documentfile-1.0.0/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/1d8567ac74a10c8ffc300238511e66a6/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.print:print:1.0.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/849e61e4d6b7ee700cb7658c185123a0/transformed/print-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [io.insert-koin:koin-android:3.5.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/5d7156685d55e6d86856f047e23692a3/transformed/koin-android-3.5.0/AndroidManifest.xml:2:1-11:12
+MERGED from [com.google.android.material:material:1.10.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/60c6853a24db7102b60f0a50f31f718f/transformed/material-1.10.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/endviyou/.gradle/caches/9.7.1/transforms/47447d7a3f68ce6ca894bb1c9849e893/transformed/constraintlayout-2.1.4/AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/3a1a8e40cce9037a933d616ef3fcc045/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.appcompat:appcompat:1.6.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/b924378c6bbc97294ced07a3d6f219aa/transformed/appcompat-1.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.recyclerview:recyclerview:1.3.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/99ffd6ccb820b6557d4dc082305e2fab/transformed/recyclerview-1.3.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager2:viewpager2:1.1.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/b3d45083f2552eba401e60bd21fea6ad/transformed/viewpager2-1.1.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.fragment:fragment:1.6.2] /Users/endviyou/.gradle/caches/9.7.1/transforms/bb116fcbbb6cc96d0816905092997dd3/transformed/fragment-1.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.fragment:fragment-ktx:1.6.2] /Users/endviyou/.gradle/caches/9.7.1/transforms/23ba8dea73f637ea70f6462a2141d0df/transformed/fragment-ktx-1.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity:1.8.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/991e535c68d4e9d0bcef7f54b2c20d79/transformed/activity-1.8.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-ktx:1.8.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/5144681f2f378bb5085f6a2b78b0a901/transformed/activity-ktx-1.8.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/6ec4eb49aa04f2adb48781b5a8fd8b7b/transformed/emoji2-views-helper-1.2.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.2.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/5c40a9541bf2bb502070aa77e737eeb6/transformed/emoji2-1.2.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/19a0199f2c1b6c88a788ef3dcdec9629/transformed/drawerlayout-1.1.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/f562020a955d34fff7ef8e82f65294fc/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/36b4dbc0c0f97590193c797e31d4f942/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.transition:transition:1.2.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/ff9a9c5d0e360a3806de40ae7a4a6314/transformed/transition-1.2.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/c121d652f51b9216b2793609b5042cad/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/64e86618bdb95210423b6653f25dc7e5/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/04e98fa4ae131cb3f3486009546c3859/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.1.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/2de7f79c88408030b7dbd8d11f590839/transformed/customview-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/90e5417d6b842bb6216df5f45b6381fd/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/7db331cd205295022df74ddfbef46bb3/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core:1.10.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/e981b9a706076f19d4709514be33b1fb/transformed/core-1.10.1/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/a714a55dafc422538dea36ef295d3f75/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/611b9502fa842a1af9df7ab196277439/transformed/savedstate-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/54946e0698b3470d68576fb88418a9d4/transformed/lifecycle-livedata-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/be74410436fa44e81cd3ce45593076ab/transformed/lifecycle-livedata-core-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/d0e98d963e01e0ce79ba2a6aaf4accd0/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/e400e9bb1e2113ee7525a3906c7c6a36/transformed/lifecycle-runtime-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/f58d24d9ff16567ecf13f09b92f6c8bc/transformed/lifecycle-livedata-core-ktx-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/cc698dbbcb985e761cbede52307a1ec7/transformed/lifecycle-viewmodel-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/b1b5b60d37d008700d0ee3eb9351e095/transformed/lifecycle-viewmodel-ktx-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/8d5d3a402dc56e8fcdf206cb751265d4/transformed/lifecycle-runtime-ktx-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/45a73e53270f5af6769573323971f7fb/transformed/lifecycle-viewmodel-savedstate-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/3c752b30ff5c7d600d2a117d31823bf6/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.core:core-ktx:1.10.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/46573de6ab03fb97b7927ed84cd099eb/transformed/core-ktx-1.10.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.room:room-runtime-android:2.7.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/84360f983b45706507a55e2f2c6e5741/transformed/room-runtime-release/AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.room:room-ktx:2.7.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/85f5441e61ab013333ed3e60b5645e8f/transformed/room-ktx-2.7.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/05496874235817e2065267a1306a67c3/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/6528e50a697e219c5c17e0d2ca374879/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.sqlite:sqlite-framework-android:2.5.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/712b8ab265003a32cdc9a44fa677577f/transformed/sqlite-framework-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite-android:2.5.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/a7368e41f0179eff88c0d3db668aa06e/transformed/sqlite-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/af8b06467f1d538adf26e465cf87b87b/transformed/cursoradapter-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/fcacc8fa2e0a1aabf97c241635fedf80/transformed/cardview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/bc5e4ddb397f6d44e4c2b72d545d903a/transformed/startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/28d06b2807e90e51e52c5754a6c6db04/transformed/tracing-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/e26fbd025e9c0b17be89d45fdb99379e/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/aa9c2b3a5bf53a5d0f016912aeab3242/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/bda4bb07bd3156dae8044d2f0d61f51f/transformed/documentfile-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/40c549e6d34f37e2362efcc7ae030c0e/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/8c0d63a381fcb401316197ce0fcdbce3/transformed/print-1.0.0/AndroidManifest.xml:17:1-22:12
 	package
 		INJECTED from /Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml
 	android:versionName
@@ -78,30 +78,30 @@ ADDED from /Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:5
 application
 ADDED from /Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:7:5-42:19
 INJECTED from /Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:7:5-42:19
-MERGED from [io.insert-koin:koin-android:3.5.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/919810decb6f0486bd9aa0f21c921ffc/transformed/koin-android-3.5.0/AndroidManifest.xml:9:5-20
-MERGED from [io.insert-koin:koin-android:3.5.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/919810decb6f0486bd9aa0f21c921ffc/transformed/koin-android-3.5.0/AndroidManifest.xml:9:5-20
-MERGED from [com.google.android.material:material:1.10.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/7a6f6c445b6bc21e1df88fd79790e080/transformed/material-1.10.0/AndroidManifest.xml:22:5-20
-MERGED from [com.google.android.material:material:1.10.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/7a6f6c445b6bc21e1df88fd79790e080/transformed/material-1.10.0/AndroidManifest.xml:22:5-20
-MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/endviyou/.gradle/caches/9.6.0/transforms/3f7abffa21ef2a9a5b8b3cdcccd1c78f/transformed/constraintlayout-2.1.4/AndroidManifest.xml:9:5-20
-MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/endviyou/.gradle/caches/9.6.0/transforms/3f7abffa21ef2a9a5b8b3cdcccd1c78f/transformed/constraintlayout-2.1.4/AndroidManifest.xml:9:5-20
-MERGED from [androidx.emoji2:emoji2:1.2.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/0ef2663574c685146110c3d7d5f5004e/transformed/emoji2-1.2.0/AndroidManifest.xml:23:5-33:19
-MERGED from [androidx.emoji2:emoji2:1.2.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/0ef2663574c685146110c3d7d5f5004e/transformed/emoji2-1.2.0/AndroidManifest.xml:23:5-33:19
-MERGED from [androidx.core:core:1.10.1] /Users/endviyou/.gradle/caches/9.6.0/transforms/d2f5fc3bb70eab2b621f6c6f444321ac/transformed/core-1.10.1/AndroidManifest.xml:28:5-89
-MERGED from [androidx.core:core:1.10.1] /Users/endviyou/.gradle/caches/9.6.0/transforms/d2f5fc3bb70eab2b621f6c6f444321ac/transformed/core-1.10.1/AndroidManifest.xml:28:5-89
-MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/5a720b13445cb86b79a6a77fb061651c/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:23:5-33:19
-MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/5a720b13445cb86b79a6a77fb061651c/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:23:5-33:19
-MERGED from [androidx.room:room-runtime-android:2.7.1] /Users/endviyou/.gradle/caches/9.6.0/transforms/6563ffb07763fe5d2e8b7911f1e3bcef/transformed/room-runtime-release/AndroidManifest.xml:23:5-29:19
-MERGED from [androidx.room:room-runtime-android:2.7.1] /Users/endviyou/.gradle/caches/9.6.0/transforms/6563ffb07763fe5d2e8b7911f1e3bcef/transformed/room-runtime-release/AndroidManifest.xml:23:5-29:19
-MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/endviyou/.gradle/caches/9.6.0/transforms/4739015fd3a512e416bd86bc6df4a873/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
-MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/endviyou/.gradle/caches/9.6.0/transforms/4739015fd3a512e416bd86bc6df4a873/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
-MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/d8b5d7570e779d7e92b993f1bf2225f5/transformed/profileinstaller-1.3.0/AndroidManifest.xml:23:5-53:19
-MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/d8b5d7570e779d7e92b993f1bf2225f5/transformed/profileinstaller-1.3.0/AndroidManifest.xml:23:5-53:19
-MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/endviyou/.gradle/caches/9.6.0/transforms/54cb5efad870929d2d37d5fe559e5c95/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
-MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/endviyou/.gradle/caches/9.6.0/transforms/54cb5efad870929d2d37d5fe559e5c95/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [io.insert-koin:koin-android:3.5.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/5d7156685d55e6d86856f047e23692a3/transformed/koin-android-3.5.0/AndroidManifest.xml:9:5-20
+MERGED from [io.insert-koin:koin-android:3.5.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/5d7156685d55e6d86856f047e23692a3/transformed/koin-android-3.5.0/AndroidManifest.xml:9:5-20
+MERGED from [com.google.android.material:material:1.10.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/60c6853a24db7102b60f0a50f31f718f/transformed/material-1.10.0/AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.10.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/60c6853a24db7102b60f0a50f31f718f/transformed/material-1.10.0/AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/endviyou/.gradle/caches/9.7.1/transforms/47447d7a3f68ce6ca894bb1c9849e893/transformed/constraintlayout-2.1.4/AndroidManifest.xml:9:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/endviyou/.gradle/caches/9.7.1/transforms/47447d7a3f68ce6ca894bb1c9849e893/transformed/constraintlayout-2.1.4/AndroidManifest.xml:9:5-20
+MERGED from [androidx.emoji2:emoji2:1.2.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/5c40a9541bf2bb502070aa77e737eeb6/transformed/emoji2-1.2.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.2.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/5c40a9541bf2bb502070aa77e737eeb6/transformed/emoji2-1.2.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.10.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/e981b9a706076f19d4709514be33b1fb/transformed/core-1.10.1/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.10.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/e981b9a706076f19d4709514be33b1fb/transformed/core-1.10.1/AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/d0e98d963e01e0ce79ba2a6aaf4accd0/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/d0e98d963e01e0ce79ba2a6aaf4accd0/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.room:room-runtime-android:2.7.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/84360f983b45706507a55e2f2c6e5741/transformed/room-runtime-release/AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.room:room-runtime-android:2.7.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/84360f983b45706507a55e2f2c6e5741/transformed/room-runtime-release/AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/6528e50a697e219c5c17e0d2ca374879/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/6528e50a697e219c5c17e0d2ca374879/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/bc5e4ddb397f6d44e4c2b72d545d903a/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/bc5e4ddb397f6d44e4c2b72d545d903a/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
 	android:extractNativeLibs
 		INJECTED from /Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml
 	android:appComponentFactory
-		ADDED from [androidx.core:core:1.10.1] /Users/endviyou/.gradle/caches/9.6.0/transforms/d2f5fc3bb70eab2b621f6c6f444321ac/transformed/core-1.10.1/AndroidManifest.xml:28:18-86
+		ADDED from [androidx.core:core:1.10.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/e981b9a706076f19d4709514be33b1fb/transformed/core-1.10.1/AndroidManifest.xml:28:18-86
 	android:supportsRtl
 		ADDED from /Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml:17:9-35
 	android:label
@@ -164,213 +164,213 @@ uses-sdk
 INJECTED from /Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
 INJECTED from /Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml
 INJECTED from /Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml
-MERGED from [io.insert-koin:koin-android:3.5.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/919810decb6f0486bd9aa0f21c921ffc/transformed/koin-android-3.5.0/AndroidManifest.xml:5:5-7:41
-MERGED from [io.insert-koin:koin-android:3.5.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/919810decb6f0486bd9aa0f21c921ffc/transformed/koin-android-3.5.0/AndroidManifest.xml:5:5-7:41
-MERGED from [com.google.android.material:material:1.10.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/7a6f6c445b6bc21e1df88fd79790e080/transformed/material-1.10.0/AndroidManifest.xml:20:5-44
-MERGED from [com.google.android.material:material:1.10.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/7a6f6c445b6bc21e1df88fd79790e080/transformed/material-1.10.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/endviyou/.gradle/caches/9.6.0/transforms/3f7abffa21ef2a9a5b8b3cdcccd1c78f/transformed/constraintlayout-2.1.4/AndroidManifest.xml:5:5-7:41
-MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/endviyou/.gradle/caches/9.6.0/transforms/3f7abffa21ef2a9a5b8b3cdcccd1c78f/transformed/constraintlayout-2.1.4/AndroidManifest.xml:5:5-7:41
-MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /Users/endviyou/.gradle/caches/9.6.0/transforms/73473debf2bc3ae85e7b398a6cb71678/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:20:5-44
-MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /Users/endviyou/.gradle/caches/9.6.0/transforms/73473debf2bc3ae85e7b398a6cb71678/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:20:5-44
-MERGED from [androidx.appcompat:appcompat:1.6.1] /Users/endviyou/.gradle/caches/9.6.0/transforms/ca1fbba643946172f0eb441161d4de17/transformed/appcompat-1.6.1/AndroidManifest.xml:20:5-44
-MERGED from [androidx.appcompat:appcompat:1.6.1] /Users/endviyou/.gradle/caches/9.6.0/transforms/ca1fbba643946172f0eb441161d4de17/transformed/appcompat-1.6.1/AndroidManifest.xml:20:5-44
-MERGED from [androidx.recyclerview:recyclerview:1.3.1] /Users/endviyou/.gradle/caches/9.6.0/transforms/0dfa182e96a195b549153a6dc0d7ffe3/transformed/recyclerview-1.3.1/AndroidManifest.xml:20:5-44
-MERGED from [androidx.recyclerview:recyclerview:1.3.1] /Users/endviyou/.gradle/caches/9.6.0/transforms/0dfa182e96a195b549153a6dc0d7ffe3/transformed/recyclerview-1.3.1/AndroidManifest.xml:20:5-44
-MERGED from [androidx.viewpager2:viewpager2:1.1.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/8f408bc92bdf6de2128f6e64402179ba/transformed/viewpager2-1.1.0/AndroidManifest.xml:5:5-44
-MERGED from [androidx.viewpager2:viewpager2:1.1.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/8f408bc92bdf6de2128f6e64402179ba/transformed/viewpager2-1.1.0/AndroidManifest.xml:5:5-44
-MERGED from [androidx.fragment:fragment:1.6.2] /Users/endviyou/.gradle/caches/9.6.0/transforms/a777394843db98ea25202f74acab99ff/transformed/fragment-1.6.2/AndroidManifest.xml:20:5-44
-MERGED from [androidx.fragment:fragment:1.6.2] /Users/endviyou/.gradle/caches/9.6.0/transforms/a777394843db98ea25202f74acab99ff/transformed/fragment-1.6.2/AndroidManifest.xml:20:5-44
-MERGED from [androidx.fragment:fragment-ktx:1.6.2] /Users/endviyou/.gradle/caches/9.6.0/transforms/5836c89792f394e3ef48af2e4791aa01/transformed/fragment-ktx-1.6.2/AndroidManifest.xml:20:5-44
-MERGED from [androidx.fragment:fragment-ktx:1.6.2] /Users/endviyou/.gradle/caches/9.6.0/transforms/5836c89792f394e3ef48af2e4791aa01/transformed/fragment-ktx-1.6.2/AndroidManifest.xml:20:5-44
-MERGED from [androidx.activity:activity:1.8.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/a1e2740e90462d2150d213a10df738c5/transformed/activity-1.8.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.activity:activity:1.8.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/a1e2740e90462d2150d213a10df738c5/transformed/activity-1.8.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.activity:activity-ktx:1.8.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/73d592fd8aec3328dfa5b3343c1f0bab/transformed/activity-ktx-1.8.0/AndroidManifest.xml:5:5-44
-MERGED from [androidx.activity:activity-ktx:1.8.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/73d592fd8aec3328dfa5b3343c1f0bab/transformed/activity-ktx-1.8.0/AndroidManifest.xml:5:5-44
-MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/c6202ea47b255418283c875ee282c113/transformed/emoji2-views-helper-1.2.0/AndroidManifest.xml:5:5-44
-MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/c6202ea47b255418283c875ee282c113/transformed/emoji2-views-helper-1.2.0/AndroidManifest.xml:5:5-44
-MERGED from [androidx.emoji2:emoji2:1.2.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/0ef2663574c685146110c3d7d5f5004e/transformed/emoji2-1.2.0/AndroidManifest.xml:21:5-44
-MERGED from [androidx.emoji2:emoji2:1.2.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/0ef2663574c685146110c3d7d5f5004e/transformed/emoji2-1.2.0/AndroidManifest.xml:21:5-44
-MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/endviyou/.gradle/caches/9.6.0/transforms/bf9635e1b29fa723b253243f81f3fd7b/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/endviyou/.gradle/caches/9.6.0/transforms/bf9635e1b29fa723b253243f81f3fd7b/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/8f8c9da14d5ee22c4481ec9628b2b7f2/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/8f8c9da14d5ee22c4481ec9628b2b7f2/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/069821d9b0855b38f93f4cbbb3cbf381/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/069821d9b0855b38f93f4cbbb3cbf381/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.transition:transition:1.2.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/b4a9e33eeb97ea0801fa5a6cb70c312f/transformed/transition-1.2.0/AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.transition:transition:1.2.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/b4a9e33eeb97ea0801fa5a6cb70c312f/transformed/transition-1.2.0/AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/0e66402096db9f0902b573d57763ca3f/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/0e66402096db9f0902b573d57763ca3f/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/4184f8a5c95f7b5ab27c3f0e46d3af1d/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/4184f8a5c95f7b5ab27c3f0e46d3af1d/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/4c92fbade034298c51e6cfc182d28fe0/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/4c92fbade034298c51e6cfc182d28fe0/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.customview:customview:1.1.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/2c556b77a0d181f5fc15bcb39f265eb8/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.customview:customview:1.1.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/2c556b77a0d181f5fc15bcb39f265eb8/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/5058f0ac2d59a3e9c7b679a84365ea17/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/5058f0ac2d59a3e9c7b679a84365ea17/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.loader:loader:1.0.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/d4c8f555f8a4c522179086133c92b002/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.loader:loader:1.0.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/d4c8f555f8a4c522179086133c92b002/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.core:core:1.10.1] /Users/endviyou/.gradle/caches/9.6.0/transforms/d2f5fc3bb70eab2b621f6c6f444321ac/transformed/core-1.10.1/AndroidManifest.xml:20:5-44
-MERGED from [androidx.core:core:1.10.1] /Users/endviyou/.gradle/caches/9.6.0/transforms/d2f5fc3bb70eab2b621f6c6f444321ac/transformed/core-1.10.1/AndroidManifest.xml:20:5-44
-MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/endviyou/.gradle/caches/9.6.0/transforms/67b0db93f12a535aae3f86ec7690cdc7/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
-MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/endviyou/.gradle/caches/9.6.0/transforms/67b0db93f12a535aae3f86ec7690cdc7/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
-MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/endviyou/.gradle/caches/9.6.0/transforms/29dc8e8fe113d3a8ab4f381d3c53b17d/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
-MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/endviyou/.gradle/caches/9.6.0/transforms/29dc8e8fe113d3a8ab4f381d3c53b17d/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
-MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/a284b2c375b81c35fda3bcaedb0014c7/transformed/lifecycle-livedata-2.7.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/a284b2c375b81c35fda3bcaedb0014c7/transformed/lifecycle-livedata-2.7.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/eb522ac0c10a01c4c52f346cdc46293f/transformed/lifecycle-livedata-core-2.7.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/eb522ac0c10a01c4c52f346cdc46293f/transformed/lifecycle-livedata-core-2.7.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/5a720b13445cb86b79a6a77fb061651c/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:21:5-44
-MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/5a720b13445cb86b79a6a77fb061651c/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:21:5-44
-MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/41b8d2c30247a8914037ba09e686209a/transformed/lifecycle-runtime-2.7.0/AndroidManifest.xml:5:5-44
-MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/41b8d2c30247a8914037ba09e686209a/transformed/lifecycle-runtime-2.7.0/AndroidManifest.xml:5:5-44
-MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/0c01d1576dff4fde7f55d002c59654d9/transformed/lifecycle-livedata-core-ktx-2.7.0/AndroidManifest.xml:5:5-44
-MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/0c01d1576dff4fde7f55d002c59654d9/transformed/lifecycle-livedata-core-ktx-2.7.0/AndroidManifest.xml:5:5-44
-MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/1c22a8feb763700ed0c9e9b4586fda54/transformed/lifecycle-viewmodel-2.7.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/1c22a8feb763700ed0c9e9b4586fda54/transformed/lifecycle-viewmodel-2.7.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/84256946c24e86d4c32bd760bb0e7368/transformed/lifecycle-viewmodel-ktx-2.7.0/AndroidManifest.xml:5:5-44
-MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/84256946c24e86d4c32bd760bb0e7368/transformed/lifecycle-viewmodel-ktx-2.7.0/AndroidManifest.xml:5:5-44
-MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/46a36377dbac4a20f7cea5fd07751980/transformed/lifecycle-runtime-ktx-2.7.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/46a36377dbac4a20f7cea5fd07751980/transformed/lifecycle-runtime-ktx-2.7.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/8835f7bd2654da64fe1ba5b8884ce153/transformed/lifecycle-viewmodel-savedstate-2.7.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/8835f7bd2654da64fe1ba5b8884ce153/transformed/lifecycle-viewmodel-savedstate-2.7.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/c536b3eedc793f9e58ee1ba43f26daa0/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
-MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/c536b3eedc793f9e58ee1ba43f26daa0/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
-MERGED from [androidx.core:core-ktx:1.10.1] /Users/endviyou/.gradle/caches/9.6.0/transforms/44213ecc34596d6604f70c5de79f3ec8/transformed/core-ktx-1.10.1/AndroidManifest.xml:5:5-44
-MERGED from [androidx.core:core-ktx:1.10.1] /Users/endviyou/.gradle/caches/9.6.0/transforms/44213ecc34596d6604f70c5de79f3ec8/transformed/core-ktx-1.10.1/AndroidManifest.xml:5:5-44
-MERGED from [androidx.room:room-runtime-android:2.7.1] /Users/endviyou/.gradle/caches/9.6.0/transforms/6563ffb07763fe5d2e8b7911f1e3bcef/transformed/room-runtime-release/AndroidManifest.xml:21:5-44
-MERGED from [androidx.room:room-runtime-android:2.7.1] /Users/endviyou/.gradle/caches/9.6.0/transforms/6563ffb07763fe5d2e8b7911f1e3bcef/transformed/room-runtime-release/AndroidManifest.xml:21:5-44
-MERGED from [androidx.room:room-ktx:2.7.1] /Users/endviyou/.gradle/caches/9.6.0/transforms/65b3dc739b4b776ae5015af2f3035ab1/transformed/room-ktx-2.7.1/AndroidManifest.xml:20:5-44
-MERGED from [androidx.room:room-ktx:2.7.1] /Users/endviyou/.gradle/caches/9.6.0/transforms/65b3dc739b4b776ae5015af2f3035ab1/transformed/room-ktx-2.7.1/AndroidManifest.xml:20:5-44
-MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/endviyou/.gradle/caches/9.6.0/transforms/eee1f652b15317ed69b0862e9b28832b/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
-MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/endviyou/.gradle/caches/9.6.0/transforms/eee1f652b15317ed69b0862e9b28832b/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
-MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/endviyou/.gradle/caches/9.6.0/transforms/4739015fd3a512e416bd86bc6df4a873/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/endviyou/.gradle/caches/9.6.0/transforms/4739015fd3a512e416bd86bc6df4a873/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.sqlite:sqlite-framework-android:2.5.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/8bebaea93476470f0f1fc9ca3ca05e16/transformed/sqlite-framework-release/AndroidManifest.xml:20:5-44
-MERGED from [androidx.sqlite:sqlite-framework-android:2.5.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/8bebaea93476470f0f1fc9ca3ca05e16/transformed/sqlite-framework-release/AndroidManifest.xml:20:5-44
-MERGED from [androidx.sqlite:sqlite-android:2.5.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/e265d88481af87dbad044ccfb7915a8b/transformed/sqlite-release/AndroidManifest.xml:20:5-44
-MERGED from [androidx.sqlite:sqlite-android:2.5.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/e265d88481af87dbad044ccfb7915a8b/transformed/sqlite-release/AndroidManifest.xml:20:5-44
-MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/e9a0755ecf31ea124da541200f7c38ff/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/e9a0755ecf31ea124da541200f7c38ff/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.cardview:cardview:1.0.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/982a6fab25850043405f7d74987ad358/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.cardview:cardview:1.0.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/982a6fab25850043405f7d74987ad358/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/d8b5d7570e779d7e92b993f1bf2225f5/transformed/profileinstaller-1.3.0/AndroidManifest.xml:21:5-44
-MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/d8b5d7570e779d7e92b993f1bf2225f5/transformed/profileinstaller-1.3.0/AndroidManifest.xml:21:5-44
-MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/endviyou/.gradle/caches/9.6.0/transforms/54cb5efad870929d2d37d5fe559e5c95/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
-MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/endviyou/.gradle/caches/9.6.0/transforms/54cb5efad870929d2d37d5fe559e5c95/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
-MERGED from [androidx.tracing:tracing:1.0.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/679b33b1507a99d3ad1c53e70a0d3cfe/transformed/tracing-1.0.0/AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.tracing:tracing:1.0.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/679b33b1507a99d3ad1c53e70a0d3cfe/transformed/tracing-1.0.0/AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/af4a6a2ea70814e3c85719624757b261/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/af4a6a2ea70814e3c85719624757b261/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/f514151e992238176b895c9dc6ea3cc9/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/f514151e992238176b895c9dc6ea3cc9/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/61f9cd2685c43479b5ebf01a4d3c6fdc/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/61f9cd2685c43479b5ebf01a4d3c6fdc/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/1d8567ac74a10c8ffc300238511e66a6/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/1d8567ac74a10c8ffc300238511e66a6/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.print:print:1.0.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/849e61e4d6b7ee700cb7658c185123a0/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.print:print:1.0.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/849e61e4d6b7ee700cb7658c185123a0/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [io.insert-koin:koin-android:3.5.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/5d7156685d55e6d86856f047e23692a3/transformed/koin-android-3.5.0/AndroidManifest.xml:5:5-7:41
+MERGED from [io.insert-koin:koin-android:3.5.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/5d7156685d55e6d86856f047e23692a3/transformed/koin-android-3.5.0/AndroidManifest.xml:5:5-7:41
+MERGED from [com.google.android.material:material:1.10.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/60c6853a24db7102b60f0a50f31f718f/transformed/material-1.10.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.10.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/60c6853a24db7102b60f0a50f31f718f/transformed/material-1.10.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/endviyou/.gradle/caches/9.7.1/transforms/47447d7a3f68ce6ca894bb1c9849e893/transformed/constraintlayout-2.1.4/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/endviyou/.gradle/caches/9.7.1/transforms/47447d7a3f68ce6ca894bb1c9849e893/transformed/constraintlayout-2.1.4/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/3a1a8e40cce9037a933d616ef3fcc045/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/3a1a8e40cce9037a933d616ef3fcc045/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/b924378c6bbc97294ced07a3d6f219aa/transformed/appcompat-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/b924378c6bbc97294ced07a3d6f219aa/transformed/appcompat-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.3.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/99ffd6ccb820b6557d4dc082305e2fab/transformed/recyclerview-1.3.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.3.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/99ffd6ccb820b6557d4dc082305e2fab/transformed/recyclerview-1.3.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.1.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/b3d45083f2552eba401e60bd21fea6ad/transformed/viewpager2-1.1.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.1.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/b3d45083f2552eba401e60bd21fea6ad/transformed/viewpager2-1.1.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.fragment:fragment:1.6.2] /Users/endviyou/.gradle/caches/9.7.1/transforms/bb116fcbbb6cc96d0816905092997dd3/transformed/fragment-1.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.fragment:fragment:1.6.2] /Users/endviyou/.gradle/caches/9.7.1/transforms/bb116fcbbb6cc96d0816905092997dd3/transformed/fragment-1.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.fragment:fragment-ktx:1.6.2] /Users/endviyou/.gradle/caches/9.7.1/transforms/23ba8dea73f637ea70f6462a2141d0df/transformed/fragment-ktx-1.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.fragment:fragment-ktx:1.6.2] /Users/endviyou/.gradle/caches/9.7.1/transforms/23ba8dea73f637ea70f6462a2141d0df/transformed/fragment-ktx-1.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/991e535c68d4e9d0bcef7f54b2c20d79/transformed/activity-1.8.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/991e535c68d4e9d0bcef7f54b2c20d79/transformed/activity-1.8.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/5144681f2f378bb5085f6a2b78b0a901/transformed/activity-ktx-1.8.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/5144681f2f378bb5085f6a2b78b0a901/transformed/activity-ktx-1.8.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/6ec4eb49aa04f2adb48781b5a8fd8b7b/transformed/emoji2-views-helper-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/6ec4eb49aa04f2adb48781b5a8fd8b7b/transformed/emoji2-views-helper-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/5c40a9541bf2bb502070aa77e737eeb6/transformed/emoji2-1.2.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/5c40a9541bf2bb502070aa77e737eeb6/transformed/emoji2-1.2.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/19a0199f2c1b6c88a788ef3dcdec9629/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/19a0199f2c1b6c88a788ef3dcdec9629/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/f562020a955d34fff7ef8e82f65294fc/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/f562020a955d34fff7ef8e82f65294fc/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/36b4dbc0c0f97590193c797e31d4f942/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/36b4dbc0c0f97590193c797e31d4f942/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.transition:transition:1.2.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/ff9a9c5d0e360a3806de40ae7a4a6314/transformed/transition-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.2.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/ff9a9c5d0e360a3806de40ae7a4a6314/transformed/transition-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/c121d652f51b9216b2793609b5042cad/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/c121d652f51b9216b2793609b5042cad/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/64e86618bdb95210423b6653f25dc7e5/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/64e86618bdb95210423b6653f25dc7e5/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/04e98fa4ae131cb3f3486009546c3859/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/04e98fa4ae131cb3f3486009546c3859/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.1.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/2de7f79c88408030b7dbd8d11f590839/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/2de7f79c88408030b7dbd8d11f590839/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/90e5417d6b842bb6216df5f45b6381fd/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/90e5417d6b842bb6216df5f45b6381fd/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/7db331cd205295022df74ddfbef46bb3/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/7db331cd205295022df74ddfbef46bb3/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.10.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/e981b9a706076f19d4709514be33b1fb/transformed/core-1.10.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.10.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/e981b9a706076f19d4709514be33b1fb/transformed/core-1.10.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/a714a55dafc422538dea36ef295d3f75/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/a714a55dafc422538dea36ef295d3f75/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/611b9502fa842a1af9df7ab196277439/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/611b9502fa842a1af9df7ab196277439/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/54946e0698b3470d68576fb88418a9d4/transformed/lifecycle-livedata-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/54946e0698b3470d68576fb88418a9d4/transformed/lifecycle-livedata-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/be74410436fa44e81cd3ce45593076ab/transformed/lifecycle-livedata-core-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/be74410436fa44e81cd3ce45593076ab/transformed/lifecycle-livedata-core-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/d0e98d963e01e0ce79ba2a6aaf4accd0/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/d0e98d963e01e0ce79ba2a6aaf4accd0/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/e400e9bb1e2113ee7525a3906c7c6a36/transformed/lifecycle-runtime-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/e400e9bb1e2113ee7525a3906c7c6a36/transformed/lifecycle-runtime-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/f58d24d9ff16567ecf13f09b92f6c8bc/transformed/lifecycle-livedata-core-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/f58d24d9ff16567ecf13f09b92f6c8bc/transformed/lifecycle-livedata-core-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/cc698dbbcb985e761cbede52307a1ec7/transformed/lifecycle-viewmodel-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/cc698dbbcb985e761cbede52307a1ec7/transformed/lifecycle-viewmodel-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/b1b5b60d37d008700d0ee3eb9351e095/transformed/lifecycle-viewmodel-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/b1b5b60d37d008700d0ee3eb9351e095/transformed/lifecycle-viewmodel-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/8d5d3a402dc56e8fcdf206cb751265d4/transformed/lifecycle-runtime-ktx-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/8d5d3a402dc56e8fcdf206cb751265d4/transformed/lifecycle-runtime-ktx-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/45a73e53270f5af6769573323971f7fb/transformed/lifecycle-viewmodel-savedstate-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/45a73e53270f5af6769573323971f7fb/transformed/lifecycle-viewmodel-savedstate-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/3c752b30ff5c7d600d2a117d31823bf6/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/3c752b30ff5c7d600d2a117d31823bf6/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.core:core-ktx:1.10.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/46573de6ab03fb97b7927ed84cd099eb/transformed/core-ktx-1.10.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.10.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/46573de6ab03fb97b7927ed84cd099eb/transformed/core-ktx-1.10.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.room:room-runtime-android:2.7.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/84360f983b45706507a55e2f2c6e5741/transformed/room-runtime-release/AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-runtime-android:2.7.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/84360f983b45706507a55e2f2c6e5741/transformed/room-runtime-release/AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-ktx:2.7.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/85f5441e61ab013333ed3e60b5645e8f/transformed/room-ktx-2.7.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.room:room-ktx:2.7.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/85f5441e61ab013333ed3e60b5645e8f/transformed/room-ktx-2.7.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/05496874235817e2065267a1306a67c3/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/05496874235817e2065267a1306a67c3/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/6528e50a697e219c5c17e0d2ca374879/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/6528e50a697e219c5c17e0d2ca374879/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.sqlite:sqlite-framework-android:2.5.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/712b8ab265003a32cdc9a44fa677577f/transformed/sqlite-framework-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework-android:2.5.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/712b8ab265003a32cdc9a44fa677577f/transformed/sqlite-framework-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-android:2.5.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/a7368e41f0179eff88c0d3db668aa06e/transformed/sqlite-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-android:2.5.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/a7368e41f0179eff88c0d3db668aa06e/transformed/sqlite-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/af8b06467f1d538adf26e465cf87b87b/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/af8b06467f1d538adf26e465cf87b87b/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/fcacc8fa2e0a1aabf97c241635fedf80/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/fcacc8fa2e0a1aabf97c241635fedf80/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/bc5e4ddb397f6d44e4c2b72d545d903a/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/bc5e4ddb397f6d44e4c2b72d545d903a/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/28d06b2807e90e51e52c5754a6c6db04/transformed/tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/28d06b2807e90e51e52c5754a6c6db04/transformed/tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/e26fbd025e9c0b17be89d45fdb99379e/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/e26fbd025e9c0b17be89d45fdb99379e/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/aa9c2b3a5bf53a5d0f016912aeab3242/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/aa9c2b3a5bf53a5d0f016912aeab3242/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/bda4bb07bd3156dae8044d2f0d61f51f/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/bda4bb07bd3156dae8044d2f0d61f51f/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/40c549e6d34f37e2362efcc7ae030c0e/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/40c549e6d34f37e2362efcc7ae030c0e/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/8c0d63a381fcb401316197ce0fcdbce3/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/8c0d63a381fcb401316197ce0fcdbce3/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
 	android:targetSdkVersion
 		INJECTED from /Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml
 	android:minSdkVersion
 		INJECTED from /Users/endviyou/Desktop/study/bugs/app/src/main/AndroidManifest.xml
 provider#androidx.startup.InitializationProvider
-ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/0ef2663574c685146110c3d7d5f5004e/transformed/emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
-MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/5a720b13445cb86b79a6a77fb061651c/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:24:9-32:20
-MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/5a720b13445cb86b79a6a77fb061651c/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:24:9-32:20
-MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/d8b5d7570e779d7e92b993f1bf2225f5/transformed/profileinstaller-1.3.0/AndroidManifest.xml:24:9-32:20
-MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/d8b5d7570e779d7e92b993f1bf2225f5/transformed/profileinstaller-1.3.0/AndroidManifest.xml:24:9-32:20
-MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/endviyou/.gradle/caches/9.6.0/transforms/54cb5efad870929d2d37d5fe559e5c95/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
-MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/endviyou/.gradle/caches/9.6.0/transforms/54cb5efad870929d2d37d5fe559e5c95/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/5c40a9541bf2bb502070aa77e737eeb6/transformed/emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/d0e98d963e01e0ce79ba2a6aaf4accd0/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/d0e98d963e01e0ce79ba2a6aaf4accd0/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/bc5e4ddb397f6d44e4c2b72d545d903a/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/bc5e4ddb397f6d44e4c2b72d545d903a/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
 	tools:node
-		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/0ef2663574c685146110c3d7d5f5004e/transformed/emoji2-1.2.0/AndroidManifest.xml:28:13-31
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/5c40a9541bf2bb502070aa77e737eeb6/transformed/emoji2-1.2.0/AndroidManifest.xml:28:13-31
 	android:authorities
-		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/0ef2663574c685146110c3d7d5f5004e/transformed/emoji2-1.2.0/AndroidManifest.xml:26:13-68
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/5c40a9541bf2bb502070aa77e737eeb6/transformed/emoji2-1.2.0/AndroidManifest.xml:26:13-68
 	android:exported
-		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/0ef2663574c685146110c3d7d5f5004e/transformed/emoji2-1.2.0/AndroidManifest.xml:27:13-37
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/5c40a9541bf2bb502070aa77e737eeb6/transformed/emoji2-1.2.0/AndroidManifest.xml:27:13-37
 	android:name
-		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/0ef2663574c685146110c3d7d5f5004e/transformed/emoji2-1.2.0/AndroidManifest.xml:25:13-67
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/5c40a9541bf2bb502070aa77e737eeb6/transformed/emoji2-1.2.0/AndroidManifest.xml:25:13-67
 meta-data#androidx.emoji2.text.EmojiCompatInitializer
-ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/0ef2663574c685146110c3d7d5f5004e/transformed/emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
+ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/5c40a9541bf2bb502070aa77e737eeb6/transformed/emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
 	android:value
-		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/0ef2663574c685146110c3d7d5f5004e/transformed/emoji2-1.2.0/AndroidManifest.xml:31:17-49
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/5c40a9541bf2bb502070aa77e737eeb6/transformed/emoji2-1.2.0/AndroidManifest.xml:31:17-49
 	android:name
-		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/0ef2663574c685146110c3d7d5f5004e/transformed/emoji2-1.2.0/AndroidManifest.xml:30:17-75
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/5c40a9541bf2bb502070aa77e737eeb6/transformed/emoji2-1.2.0/AndroidManifest.xml:30:17-75
 permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
-ADDED from [androidx.core:core:1.10.1] /Users/endviyou/.gradle/caches/9.6.0/transforms/d2f5fc3bb70eab2b621f6c6f444321ac/transformed/core-1.10.1/AndroidManifest.xml:22:5-24:47
+ADDED from [androidx.core:core:1.10.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/e981b9a706076f19d4709514be33b1fb/transformed/core-1.10.1/AndroidManifest.xml:22:5-24:47
 	android:protectionLevel
-		ADDED from [androidx.core:core:1.10.1] /Users/endviyou/.gradle/caches/9.6.0/transforms/d2f5fc3bb70eab2b621f6c6f444321ac/transformed/core-1.10.1/AndroidManifest.xml:24:9-44
+		ADDED from [androidx.core:core:1.10.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/e981b9a706076f19d4709514be33b1fb/transformed/core-1.10.1/AndroidManifest.xml:24:9-44
 	android:name
-		ADDED from [androidx.core:core:1.10.1] /Users/endviyou/.gradle/caches/9.6.0/transforms/d2f5fc3bb70eab2b621f6c6f444321ac/transformed/core-1.10.1/AndroidManifest.xml:23:9-81
+		ADDED from [androidx.core:core:1.10.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/e981b9a706076f19d4709514be33b1fb/transformed/core-1.10.1/AndroidManifest.xml:23:9-81
 permission#com.endviyou.bugs.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
-ADDED from [androidx.core:core:1.10.1] /Users/endviyou/.gradle/caches/9.6.0/transforms/d2f5fc3bb70eab2b621f6c6f444321ac/transformed/core-1.10.1/AndroidManifest.xml:22:5-24:47
+ADDED from [androidx.core:core:1.10.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/e981b9a706076f19d4709514be33b1fb/transformed/core-1.10.1/AndroidManifest.xml:22:5-24:47
 	android:protectionLevel
-		ADDED from [androidx.core:core:1.10.1] /Users/endviyou/.gradle/caches/9.6.0/transforms/d2f5fc3bb70eab2b621f6c6f444321ac/transformed/core-1.10.1/AndroidManifest.xml:24:9-44
+		ADDED from [androidx.core:core:1.10.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/e981b9a706076f19d4709514be33b1fb/transformed/core-1.10.1/AndroidManifest.xml:24:9-44
 	android:name
-		ADDED from [androidx.core:core:1.10.1] /Users/endviyou/.gradle/caches/9.6.0/transforms/d2f5fc3bb70eab2b621f6c6f444321ac/transformed/core-1.10.1/AndroidManifest.xml:23:9-81
+		ADDED from [androidx.core:core:1.10.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/e981b9a706076f19d4709514be33b1fb/transformed/core-1.10.1/AndroidManifest.xml:23:9-81
 uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
-ADDED from [androidx.core:core:1.10.1] /Users/endviyou/.gradle/caches/9.6.0/transforms/d2f5fc3bb70eab2b621f6c6f444321ac/transformed/core-1.10.1/AndroidManifest.xml:26:5-97
+ADDED from [androidx.core:core:1.10.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/e981b9a706076f19d4709514be33b1fb/transformed/core-1.10.1/AndroidManifest.xml:26:5-97
 	android:name
-		ADDED from [androidx.core:core:1.10.1] /Users/endviyou/.gradle/caches/9.6.0/transforms/d2f5fc3bb70eab2b621f6c6f444321ac/transformed/core-1.10.1/AndroidManifest.xml:26:22-94
+		ADDED from [androidx.core:core:1.10.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/e981b9a706076f19d4709514be33b1fb/transformed/core-1.10.1/AndroidManifest.xml:26:22-94
 uses-permission#com.endviyou.bugs.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
-ADDED from [androidx.core:core:1.10.1] /Users/endviyou/.gradle/caches/9.6.0/transforms/d2f5fc3bb70eab2b621f6c6f444321ac/transformed/core-1.10.1/AndroidManifest.xml:26:5-97
+ADDED from [androidx.core:core:1.10.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/e981b9a706076f19d4709514be33b1fb/transformed/core-1.10.1/AndroidManifest.xml:26:5-97
 	android:name
-		ADDED from [androidx.core:core:1.10.1] /Users/endviyou/.gradle/caches/9.6.0/transforms/d2f5fc3bb70eab2b621f6c6f444321ac/transformed/core-1.10.1/AndroidManifest.xml:26:22-94
+		ADDED from [androidx.core:core:1.10.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/e981b9a706076f19d4709514be33b1fb/transformed/core-1.10.1/AndroidManifest.xml:26:22-94
 meta-data#androidx.lifecycle.ProcessLifecycleInitializer
-ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/5a720b13445cb86b79a6a77fb061651c/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:29:13-31:52
+ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/d0e98d963e01e0ce79ba2a6aaf4accd0/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:29:13-31:52
 	android:value
-		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/5a720b13445cb86b79a6a77fb061651c/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:31:17-49
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/d0e98d963e01e0ce79ba2a6aaf4accd0/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:31:17-49
 	android:name
-		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/5a720b13445cb86b79a6a77fb061651c/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:30:17-78
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/d0e98d963e01e0ce79ba2a6aaf4accd0/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:30:17-78
 service#androidx.room.MultiInstanceInvalidationService
-ADDED from [androidx.room:room-runtime-android:2.7.1] /Users/endviyou/.gradle/caches/9.6.0/transforms/6563ffb07763fe5d2e8b7911f1e3bcef/transformed/room-runtime-release/AndroidManifest.xml:24:9-28:63
+ADDED from [androidx.room:room-runtime-android:2.7.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/84360f983b45706507a55e2f2c6e5741/transformed/room-runtime-release/AndroidManifest.xml:24:9-28:63
 	android:exported
-		ADDED from [androidx.room:room-runtime-android:2.7.1] /Users/endviyou/.gradle/caches/9.6.0/transforms/6563ffb07763fe5d2e8b7911f1e3bcef/transformed/room-runtime-release/AndroidManifest.xml:27:13-37
+		ADDED from [androidx.room:room-runtime-android:2.7.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/84360f983b45706507a55e2f2c6e5741/transformed/room-runtime-release/AndroidManifest.xml:27:13-37
 	tools:ignore
-		ADDED from [androidx.room:room-runtime-android:2.7.1] /Users/endviyou/.gradle/caches/9.6.0/transforms/6563ffb07763fe5d2e8b7911f1e3bcef/transformed/room-runtime-release/AndroidManifest.xml:28:13-60
+		ADDED from [androidx.room:room-runtime-android:2.7.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/84360f983b45706507a55e2f2c6e5741/transformed/room-runtime-release/AndroidManifest.xml:28:13-60
 	android:directBootAware
-		ADDED from [androidx.room:room-runtime-android:2.7.1] /Users/endviyou/.gradle/caches/9.6.0/transforms/6563ffb07763fe5d2e8b7911f1e3bcef/transformed/room-runtime-release/AndroidManifest.xml:26:13-43
+		ADDED from [androidx.room:room-runtime-android:2.7.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/84360f983b45706507a55e2f2c6e5741/transformed/room-runtime-release/AndroidManifest.xml:26:13-43
 	android:name
-		ADDED from [androidx.room:room-runtime-android:2.7.1] /Users/endviyou/.gradle/caches/9.6.0/transforms/6563ffb07763fe5d2e8b7911f1e3bcef/transformed/room-runtime-release/AndroidManifest.xml:25:13-74
+		ADDED from [androidx.room:room-runtime-android:2.7.1] /Users/endviyou/.gradle/caches/9.7.1/transforms/84360f983b45706507a55e2f2c6e5741/transformed/room-runtime-release/AndroidManifest.xml:25:13-74
 meta-data#androidx.profileinstaller.ProfileInstallerInitializer
-ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/d8b5d7570e779d7e92b993f1bf2225f5/transformed/profileinstaller-1.3.0/AndroidManifest.xml:29:13-31:52
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:29:13-31:52
 	android:value
-		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/d8b5d7570e779d7e92b993f1bf2225f5/transformed/profileinstaller-1.3.0/AndroidManifest.xml:31:17-49
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:31:17-49
 	android:name
-		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/d8b5d7570e779d7e92b993f1bf2225f5/transformed/profileinstaller-1.3.0/AndroidManifest.xml:30:17-85
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:30:17-85
 receiver#androidx.profileinstaller.ProfileInstallReceiver
-ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/d8b5d7570e779d7e92b993f1bf2225f5/transformed/profileinstaller-1.3.0/AndroidManifest.xml:34:9-52:20
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:34:9-52:20
 	android:enabled
-		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/d8b5d7570e779d7e92b993f1bf2225f5/transformed/profileinstaller-1.3.0/AndroidManifest.xml:37:13-35
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:37:13-35
 	android:exported
-		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/d8b5d7570e779d7e92b993f1bf2225f5/transformed/profileinstaller-1.3.0/AndroidManifest.xml:38:13-36
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:38:13-36
 	android:permission
-		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/d8b5d7570e779d7e92b993f1bf2225f5/transformed/profileinstaller-1.3.0/AndroidManifest.xml:39:13-57
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:39:13-57
 	android:directBootAware
-		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/d8b5d7570e779d7e92b993f1bf2225f5/transformed/profileinstaller-1.3.0/AndroidManifest.xml:36:13-44
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:36:13-44
 	android:name
-		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/d8b5d7570e779d7e92b993f1bf2225f5/transformed/profileinstaller-1.3.0/AndroidManifest.xml:35:13-76
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:35:13-76
 intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
-ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/d8b5d7570e779d7e92b993f1bf2225f5/transformed/profileinstaller-1.3.0/AndroidManifest.xml:40:13-42:29
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:40:13-42:29
 action#androidx.profileinstaller.action.INSTALL_PROFILE
-ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/d8b5d7570e779d7e92b993f1bf2225f5/transformed/profileinstaller-1.3.0/AndroidManifest.xml:41:17-91
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:41:17-91
 	android:name
-		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/d8b5d7570e779d7e92b993f1bf2225f5/transformed/profileinstaller-1.3.0/AndroidManifest.xml:41:25-88
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:41:25-88
 intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
-ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/d8b5d7570e779d7e92b993f1bf2225f5/transformed/profileinstaller-1.3.0/AndroidManifest.xml:43:13-45:29
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:43:13-45:29
 action#androidx.profileinstaller.action.SKIP_FILE
-ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/d8b5d7570e779d7e92b993f1bf2225f5/transformed/profileinstaller-1.3.0/AndroidManifest.xml:44:17-85
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:44:17-85
 	android:name
-		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/d8b5d7570e779d7e92b993f1bf2225f5/transformed/profileinstaller-1.3.0/AndroidManifest.xml:44:25-82
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:44:25-82
 intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
-ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/d8b5d7570e779d7e92b993f1bf2225f5/transformed/profileinstaller-1.3.0/AndroidManifest.xml:46:13-48:29
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:46:13-48:29
 action#androidx.profileinstaller.action.SAVE_PROFILE
-ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/d8b5d7570e779d7e92b993f1bf2225f5/transformed/profileinstaller-1.3.0/AndroidManifest.xml:47:17-88
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:47:17-88
 	android:name
-		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/d8b5d7570e779d7e92b993f1bf2225f5/transformed/profileinstaller-1.3.0/AndroidManifest.xml:47:25-85
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:47:25-85
 intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
-ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/d8b5d7570e779d7e92b993f1bf2225f5/transformed/profileinstaller-1.3.0/AndroidManifest.xml:49:13-51:29
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:49:13-51:29
 action#androidx.profileinstaller.action.BENCHMARK_OPERATION
-ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/d8b5d7570e779d7e92b993f1bf2225f5/transformed/profileinstaller-1.3.0/AndroidManifest.xml:50:17-95
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:50:17-95
 	android:name
-		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.6.0/transforms/d8b5d7570e779d7e92b993f1bf2225f5/transformed/profileinstaller-1.3.0/AndroidManifest.xml:50:25-92
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/endviyou/.gradle/caches/9.7.1/transforms/eb2c8f1868814ffccd5f6c4e06262d61/transformed/profileinstaller-1.3.0/AndroidManifest.xml:50:25-92

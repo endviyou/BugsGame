@@ -32,7 +32,11 @@ class GameFragment : Fragment() {
     private var roundDuration = 60
 
     // ViewModel теперь хранит и таймер, и состояние
+    //KOIN. Он сам достает ViewModel.
     private val gameViewModel: GameViewModel by viewModel()
+
+    private lateinit var btnTournament: Button
+
 
     override fun onCreateView(
         inflater: LayoutInflater,
@@ -45,6 +49,7 @@ class GameFragment : Fragment() {
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
 
+        // 1. Находим элементы
         gameView = view.findViewById(R.id.gameView)
         tvScore = view.findViewById(R.id.tvScore)
         tvTimer = view.findViewById(R.id.tvTimer)
@@ -56,17 +61,17 @@ class GameFragment : Fragment() {
         gameView.setScore(gameViewModel.score)
         tvScore.text = "Очки: ${gameViewModel.score}"
 
+        // 3. Если в игре изменился счёт, обновляем ViewModel и текст
         gameView.onScoreChanged = { score ->
             gameViewModel.updateScore(score)
             tvScore.text = "Очки: $score"
         }
 
+        // 4. Подписываемся на изменения (LiveData)
         setupButton()
-
-        // ВАЖНО: Сначала подписываемся, потом запускаем
         setupObservers()
 
-        // Если игра шла до поворота — принудительно запускаем
+        // Если игра шла до поворота — принудительно запускаем жуков
         if (gameViewModel.isGameRunning.value == true) {
             gameView.startGame()
         }
@@ -77,10 +82,14 @@ class GameFragment : Fragment() {
                 gameView.setGoldPrice(price)
             }
         }
+        btnTournament = view.findViewById(R.id.btnTournament)
+        btnTournament.setOnClickListener {
+            showTournamentPlayerSelection()
+        }
     }
 
     private fun setupObservers() {
-        // Таймер
+        // Следим за таймером. ViewModel обновляет -> Экран показывает.
         gameViewModel.timeLeft.observe(viewLifecycleOwner) { seconds ->
             tvTimer.text = "$seconds"
         }
@@ -194,4 +203,58 @@ class GameFragment : Fragment() {
         return prefs.getString("nickname", null)
     }
 
+    private fun showTournamentPlayerSelection() {
+        CoroutineScope(Dispatchers.IO).launch {
+            val dao = AppDatabase.getInstance(requireContext()).bestRecordDao()
+            val records = dao.getUniquePlayers()
+
+            withContext(Dispatchers.Main) {
+                if (records.size < 3) {
+                    Toast.makeText(
+                        requireContext(),
+                        "Для турнира нужно минимум 3 игрока. Зарегистрируйте их!",
+                        Toast.LENGTH_LONG
+                    ).show()
+                    return@withContext
+                }
+
+                // 1. Создаем массив ников и массив выбранных (по умолчанию все false)
+                val nicknames = records.map { it.nickname }.toTypedArray()
+                val checkedItems = BooleanArray(records.size) { false }
+
+                // 2. Показываем диалог с чекбоксами
+                androidx.appcompat.app.AlertDialog.Builder(requireContext())
+                    .setTitle("Выберите игроков для турнира")
+                    .setMultiChoiceItems(nicknames, checkedItems) { _, which, isChecked ->
+                        checkedItems[which] = isChecked
+                    }
+                    .setPositiveButton("Начать") { _, _ ->
+                        // 3. Собираем выбранных
+                        val selectedPlayers = mutableListOf<String>()
+                        checkedItems.forEachIndexed { index, isChecked ->
+                            if (isChecked) {
+                                selectedPlayers.add(nicknames[index])
+                            }
+                        }
+
+                        if (selectedPlayers.size < 3) {
+                            Toast.makeText(
+                                requireContext(),
+                                "Выберите минимум 3 игрока!",
+                                Toast.LENGTH_LONG
+                            ).show()
+                        } else {
+                            // TODO: Запуск турнира (следующий этап)
+                            Toast.makeText(
+                                requireContext(),
+                                "Выбрано: ${selectedPlayers.joinToString()}",
+                                Toast.LENGTH_LONG
+                            ).show()
+                        }
+                    }
+                    .setNegativeButton("Отмена", null)
+                    .show()
+            }
+        }
+    }
 }

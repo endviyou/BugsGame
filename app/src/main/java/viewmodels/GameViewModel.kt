@@ -9,13 +9,14 @@ import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 
 class GameViewModel : ViewModel() {
-
+    //данные
     var score: Int = 0
-        private set
+        private set //Менять можно только внутри ViewModel
 
     var roundDuration: Int = 60
     var secondsLeft: Int = 60
 
+    // 2. LiveData (чтобы экран мог "следить" за изменениями)
     private val _isGameRunning = MutableLiveData(false)
     val isGameRunning: LiveData<Boolean> = _isGameRunning
 
@@ -25,6 +26,7 @@ class GameViewModel : ViewModel() {
     private val _gameFinished = MutableLiveData(false)
     val gameFinished: LiveData<Boolean> = _gameFinished
 
+    // 3. Таймер
     private var timerJob: Job? = null
 
     fun updateScore(newScore: Int) {
@@ -62,14 +64,15 @@ class GameViewModel : ViewModel() {
 
     private fun startTimer() {
         timerJob?.cancel()
+        // viewModelScope живет, пока жива ViewModel (даже при поворотах)
         timerJob = viewModelScope.launch {
             while (secondsLeft > 0) {
-                delay(1000L)
+                delay(1000L) // Ждем 1 секунду
                 secondsLeft--
-                _timeLeft.postValue(secondsLeft)
+                _timeLeft.postValue(secondsLeft) // Говорим экрану: "обновись"
             }
             _isGameRunning.postValue(false)
-            _gameFinished.postValue(true)
+            _gameFinished.postValue(true) // Игра окончена
         }
     }
 }

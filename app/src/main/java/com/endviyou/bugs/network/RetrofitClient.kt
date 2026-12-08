@@ -5,9 +5,7 @@ import okhttp3.logging.HttpLoggingInterceptor
 import retrofit2.Retrofit
 import retrofit2.converter.simplexml.SimpleXmlConverterFactory
 
-/**
- * Singleton для Retrofit
- */
+
 object RetrofitClient {
 
     private const val BASE_URL = "http://www.cbr.ru/"

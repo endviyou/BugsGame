@@ -31,6 +31,7 @@ id btnSave
 id btnSaveSettings
 id btnSelectPlayer
 id btnStartStop
+id btnTournament
 id calendarView
 id etFullName
 id gameView

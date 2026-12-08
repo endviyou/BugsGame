@@ -25,4 +25,13 @@ interface BestRecordDao {
 
     @Query("SELECT * FROM records ORDER BY difficulty ASC, score DESC")
     suspend fun getAllRecords(): List<BestRecord>
+
+    @Query("""
+    SELECT * FROM records 
+    WHERE id IN (
+        SELECT MAX(id) FROM records GROUP BY nickname
+    )
+    ORDER BY nickname ASC
+""")
+    suspend fun getUniquePlayers(): List<BestRecord>
 }

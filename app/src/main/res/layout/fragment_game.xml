@@ -15,7 +15,6 @@
         android:background="#e65100"
         android:gravity="center_vertical">
 
-        <!-- Счёт -->
         <TextView
             android:id="@+id/tvScore"
             android:layout_width="0dp"
@@ -26,7 +25,6 @@
             android:textSize="18sp"
             android:textStyle="bold" />
 
-        <!-- Таймер -->
         <TextView
             android:id="@+id/tvTimer"
             android:layout_width="0dp"
@@ -38,13 +36,22 @@
             android:textStyle="bold"
             android:gravity="center" />
 
-        <!-- Кнопка Старт/Стоп -->
         <Button
             android:id="@+id/btnStartStop"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="Старт"
             android:backgroundTint="#ff9800"
+            android:textColor="#ffffff" />
+
+        <!-- Новая кнопка Турнира -->
+        <Button
+            android:id="@+id/btnTournament"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:text="Турнир"
+            android:backgroundTint="#4CAF50"
             android:textColor="#ffffff" />
 
     </LinearLayout>

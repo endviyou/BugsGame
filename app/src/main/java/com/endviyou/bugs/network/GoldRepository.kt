@@ -6,9 +6,6 @@ import java.text.SimpleDateFormat
 import java.util.Calendar
 import java.util.Locale
 
-/**
- * Репозиторий для получения курса золота
- */
 object GoldRepository {
 
     private var cachedPrice: Double = 0.0
@@ -17,7 +14,7 @@ object GoldRepository {
     suspend fun getGoldPrice(): Double = withContext(Dispatchers.IO) {
         val now = System.currentTimeMillis()
 
-        // Кэшируем на 1 час, чтобы не дёргать ЦБ каждую секунду
+        // Кэшируем на 1 час
         if (cachedPrice > 0 && now - lastUpdate < 60 * 60 * 1000) {
             android.util.Log.d("GOLD", "Из кэша: $cachedPrice")
             return@withContext cachedPrice

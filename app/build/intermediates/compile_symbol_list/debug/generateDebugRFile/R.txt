@@ -30,6 +30,7 @@ int id btnSave 0x0
 int id btnSaveSettings 0x0
 int id btnSelectPlayer 0x0
 int id btnStartStop 0x0
+int id btnTournament 0x0
 int id calendarView 0x0
 int id etFullName 0x0
 int id gameView 0x0

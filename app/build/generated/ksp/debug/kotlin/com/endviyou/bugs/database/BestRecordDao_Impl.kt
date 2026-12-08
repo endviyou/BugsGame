@@ -244,6 +244,56 @@ public class BestRecordDao_Impl(
     }
   }
 
+  public override suspend fun getUniquePlayers(): List<BestRecord> {
+    val _sql: String = """
+        |
+        |    SELECT * FROM records 
+        |    WHERE id IN (
+        |        SELECT MAX(id) FROM records GROUP BY nickname
+        |    )
+        |    ORDER BY nickname ASC
+        |""".trimMargin()
+    return performSuspending(__db, true, false) { _connection ->
+      val _stmt: SQLiteStatement = _connection.prepare(_sql)
+      try {
+        val _columnIndexOfId: Int = getColumnIndexOrThrow(_stmt, "id")
+        val _columnIndexOfNickname: Int = getColumnIndexOrThrow(_stmt, "nickname")
+        val _columnIndexOfDifficulty: Int = getColumnIndexOrThrow(_stmt, "difficulty")
+        val _columnIndexOfScore: Int = getColumnIndexOrThrow(_stmt, "score")
+        val _columnIndexOfCourse: Int = getColumnIndexOrThrow(_stmt, "course")
+        val _columnIndexOfGender: Int = getColumnIndexOrThrow(_stmt, "gender")
+        val _columnIndexOfZodiacSign: Int = getColumnIndexOrThrow(_stmt, "zodiacSign")
+        val _columnIndexOfDate: Int = getColumnIndexOrThrow(_stmt, "date")
+        val _result: MutableList<BestRecord> = mutableListOf()
+        while (_stmt.step()) {
+          val _item: BestRecord
+          val _tmpId: Long
+          _tmpId = _stmt.getLong(_columnIndexOfId)
+          val _tmpNickname: String
+          _tmpNickname = _stmt.getText(_columnIndexOfNickname)
+          val _tmpDifficulty: Int
+          _tmpDifficulty = _stmt.getLong(_columnIndexOfDifficulty).toInt()
+          val _tmpScore: Int
+          _tmpScore = _stmt.getLong(_columnIndexOfScore).toInt()
+          val _tmpCourse: String
+          _tmpCourse = _stmt.getText(_columnIndexOfCourse)
+          val _tmpGender: String
+          _tmpGender = _stmt.getText(_columnIndexOfGender)
+          val _tmpZodiacSign: String
+          _tmpZodiacSign = _stmt.getText(_columnIndexOfZodiacSign)
+          val _tmpDate: Long
+          _tmpDate = _stmt.getLong(_columnIndexOfDate)
+          _item =
+              BestRecord(_tmpId,_tmpNickname,_tmpDifficulty,_tmpScore,_tmpCourse,_tmpGender,_tmpZodiacSign,_tmpDate)
+          _result.add(_item)
+        }
+        _result
+      } finally {
+        _stmt.close()
+      }
+    }
+  }
+
   public companion object {
     public fun getRequiredConverters(): List<KClass<*>> = emptyList()
   }

@@ -24,14 +24,17 @@ class GoldWidgetProvider : AppWidgetProvider() {
         super.onUpdate(context, appWidgetManager, appWidgetIds)
 
         CoroutineScope(Dispatchers.IO).launch {
+            // 1. Получаем курс
             val price = GoldRepository.getGoldPrice()
             val priceText = if (price > 0) String.format(Locale.getDefault(), "%.0f ₽", price) else "—"
 
             for (appWidgetId in appWidgetIds) {
+                // 2. Берем макет виджета
                 val views = RemoteViews(context.packageName, R.layout.widget_gold)
+                // 3. Ставим текст
                 views.setTextViewText(R.id.tvWidgetPrice, priceText)
 
-                // ↓↓↓ ДОБАВЛЯЕМ ОБРАБОТКУ КЛИКА ↓↓↓
+                //  ДОБАВЛЯЕМ ОБРАБОТКУ КЛИКА
                 val intent = Intent(context, MainActivity::class.java).apply {
                     flags = Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TOP
                 }
@@ -45,7 +48,7 @@ class GoldWidgetProvider : AppWidgetProvider() {
 
                 // Устанавливаем клик на весь виджет (корневой LinearLayout)
                 views.setOnClickPendingIntent(R.id.widgetRoot, pendingIntent)
-                // ↑↑↑ КОНЕЦ ↑↑↑
+
 
                 appWidgetManager.updateAppWidget(appWidgetId, views)
             }
