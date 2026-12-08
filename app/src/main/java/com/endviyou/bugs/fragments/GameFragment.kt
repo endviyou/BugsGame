@@ -91,7 +91,7 @@ class GameFragment : Fragment() {
     }
 
     private fun setupObservers() {
-        // Следим за таймером. ViewModel обновляет -> Экран показывает.
+        // Следим за таймером
         gameViewModel.timeLeft.observe(viewLifecycleOwner) { seconds ->
             tvTimer.text = "$seconds"
         }
@@ -100,7 +100,6 @@ class GameFragment : Fragment() {
         gameViewModel.isGameRunning.observe(viewLifecycleOwner) { isRunning ->
             if (isRunning) {
                 btnStartStop.text = "Стоп"
-                // Запускаем жуков, если они еще не бегут
                 if (::gameView.isInitialized && !gameView.isRunning) {
                     gameView.startGame()
                 }
@@ -121,11 +120,23 @@ class GameFragment : Fragment() {
             if (finished) {
                 val finalScore = gameViewModel.score
 
-                // Если идет турнир
                 if (tournamentViewModel.isTournamentActive) {
                     val currentPlayer = tournamentViewModel.getCurrentPlayer()
 
-                    // Сохраняем очки и переходим к следующему
+                    // Сохраняем результат в БД для текущего игрока турнира
+                    if (currentPlayer != null) {
+                        val originalNickname = getCurrentNickname()
+                        val prefs = requireContext().getSharedPreferences("user_data", Context.MODE_PRIVATE)
+                        prefs.edit().putString("nickname", currentPlayer.nickname).apply()
+
+                        saveScoreToDatabaseForTournament(finalScore)
+
+                        if (originalNickname != null) {
+                            prefs.edit().putString("nickname", originalNickname).apply()
+                        }
+                    }
+
+                    // Переходим к следующему
                     val hasNext = tournamentViewModel.saveScoreAndNext(finalScore)
 
                     Toast.makeText(
@@ -135,12 +146,12 @@ class GameFragment : Fragment() {
                     ).show()
 
                     if (hasNext) {
-                        // Есть еще игроки
                         val nextPlayer = tournamentViewModel.getCurrentPlayer()!!
-                        Toast.makeText(requireContext(), "Ход: ${nextPlayer.nickname}", Toast.LENGTH_LONG).show()
-                        startNewTournamentRound()
+                        val currentDifficulty = requireContext()
+                            .getSharedPreferences("game_settings", Context.MODE_PRIVATE)
+                            .getInt("speed", 5)
+                        showPreparationDialog(nextPlayer.nickname, currentDifficulty)
                     } else {
-                        // Турнир закончен, показываем итоги
                         showFinalResults()
                     }
                 } else {
@@ -151,6 +162,48 @@ class GameFragment : Fragment() {
                     tvScore.text = "Очки: 0"
                     gameViewModel.resetGame()
                 }
+            }
+        }
+    }
+
+    private fun saveScoreToDatabaseForTournament(score: Int) {
+        val nickname = getCurrentNickname() ?: return
+        val prefs = requireContext().getSharedPreferences("game_settings", Context.MODE_PRIVATE)
+        val difficulty = prefs.getInt("speed", 5)
+
+        val userPrefs = requireContext().getSharedPreferences("user_data", Context.MODE_PRIVATE)
+        val course = userPrefs.getString("course", "Не указан") ?: "Не указан"
+        val gender = userPrefs.getString("gender", "Не указан") ?: "Не указан"
+        val zodiac = userPrefs.getString("zodiac", "Не указан") ?: "Не указан"
+
+        val database = AppDatabase.getInstance(requireContext())
+        val playerScoreDao = database.playerScoreDao()
+        val bestRecordDao = database.bestRecordDao()
+
+        CoroutineScope(Dispatchers.IO).launch {
+            playerScoreDao.insert(
+                PlayerScore(
+                    nickname = nickname,
+                    score = score,
+                    difficulty = difficulty,
+                    course = course,
+                    gender = gender,
+                    zodiacSign = zodiac
+                )
+            )
+
+            val existing = bestRecordDao.getRecord(nickname, difficulty)
+            if (existing == null || score > existing.score) {
+                bestRecordDao.insert(
+                    BestRecord(
+                        nickname = nickname,
+                        difficulty = difficulty,
+                        score = score,
+                        course = course,
+                        gender = gender,
+                        zodiacSign = zodiac
+                    )
+                )
             }
         }
     }
@@ -235,17 +288,30 @@ class GameFragment : Fragment() {
     private fun startNewTournamentRound() {
         val currentPlayer = tournamentViewModel.getCurrentPlayer() ?: return
 
-        // 1. Сбрасываем счет и время
+        // 1. Обновляем настройки
+        loadSettings()
+
+        // 2. ЖЕСТКО останавливаем игру
+        gameView.stopGame()
+
+        // 3. Сбрасываем ViewModel
         gameViewModel.resetGame()
-        gameView.setScore(0)
+
+        // 4. Принудительно сбрасываем GameView
+        gameView.resetScore()
+
+        // 5. Обновляем UI
         tvScore.text = "${currentPlayer.nickname}: 0"
         tvTimer.text = "$roundDuration"
 
-        // 2. Показываем диалог подготовки
-        showPreparationDialog(currentPlayer.nickname)
+        // 6. Показываем диалог
+        val currentDifficulty = requireContext()
+            .getSharedPreferences("game_settings", Context.MODE_PRIVATE)
+            .getInt("speed", 5)
+        showPreparationDialog(currentPlayer.nickname, currentDifficulty)
     }
 
-    private fun showPreparationDialog(playerName: String) {
+    private fun showPreparationDialog(playerName: String, difficulty: Int) {
         val textView = TextView(requireContext()).apply {
             text = "3"
             textSize = 60f
@@ -255,38 +321,35 @@ class GameFragment : Fragment() {
         }
 
         val dialog = androidx.appcompat.app.AlertDialog.Builder(requireContext())
-            .setTitle("Приготовиться: $playerName")
+            .setTitle("Приготовиться: $playerName\nСложность: $difficulty")
             .setView(textView)
             .setCancelable(false)
             .create()
 
         dialog.show()
 
-        // Используем Handler для последовательных обновлений
         val handler = android.os.Handler(android.os.Looper.getMainLooper())
 
-        // Через 0 сек показываем 3 (уже показано)
-        // Через 1 сек — 2
-        handler.postDelayed({
-            textView.text = "2"
-        }, 1000)
+        handler.postDelayed({ textView.text = "2" }, 1000)
+        handler.postDelayed({ textView.text = "1" }, 2000)
+        handler.postDelayed({ textView.text = "ПОЕХАЛИ!" }, 3000)
 
-        // Через 2 сек — 1
-        handler.postDelayed({
-            textView.text = "1"
-        }, 2000)
-
-        // Через 3 сек — ПОЕХАЛИ и запуск игры
-        handler.postDelayed({
-            textView.text = "ПОЕХАЛИ!"
-        }, 3000)
-
-        // Через 3.5 сек — закрываем окно и запускаем игру
         handler.postDelayed({
             dialog.dismiss()
+
+            // ЗАПУСКАЕМ ИГРУ
             gameViewModel.startNewGame(roundDuration)
+
+            // И СРАЗУ СБРАСЫВАЕМ СЧЕТ В GAMEVIEW (перебиваем всё старое)
+            gameView.resetScore()
+
         }, 3500)
     }
+    private fun getCurrentDifficulty(): Int {
+        val prefs = requireContext().getSharedPreferences("game_settings", Context.MODE_PRIVATE)
+        return prefs.getInt("speed", 5)
+    }
+
 
     private fun showTournamentPlayerSelection() {
         CoroutineScope(Dispatchers.IO).launch {

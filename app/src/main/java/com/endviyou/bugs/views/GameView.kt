@@ -591,4 +591,10 @@ class GameView @JvmOverloads constructor(
             }
         }
     }
+    // Добавь этот метод в GameView.kt
+    fun resetScore() {
+        score = 0
+        onScoreChanged?.invoke(score)
+        invalidate()
+    }
 }
