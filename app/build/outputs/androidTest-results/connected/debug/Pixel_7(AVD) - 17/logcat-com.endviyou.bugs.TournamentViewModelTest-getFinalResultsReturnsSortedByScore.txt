@@ -1,0 +1,2 @@
+12-09 22:25:11.362 23939 23953 I TestRunner: started: getFinalResultsReturnsSortedByScore(com.endviyou.bugs.TournamentViewModelTest)
+12-09 22:25:11.364 23939 23953 I TestRunner: finished: getFinalResultsReturnsSortedByScore(com.endviyou.bugs.TournamentViewModelTest)
